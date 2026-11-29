@@ -342,3 +342,49 @@ First-party sources reviewed 2026-11-28:
 - https://www.cercacoffee.com/
 - https://www.cercacoffee.com/about
 - https://www.cercacoffee.com/contact
+
+
+## Supplier run — 2026-11-29
+
+### Mailbox and duplicate control
+
+- The connected account remains `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` mailbox authorized for supplier contact.
+- A fresh connected-Gmail search found no supplier reply received after November 28, 2026 and no prior thread for White Coffee Corporation or `whitecoffee.com`.
+- This does not establish that the hosted Inbox is empty or that a Gmail-stored alias would deliver the authorized From identity. No message, Gmail draft, contact form, sample request, account, subscription, payment, agreement, product choice or volume promise was made.
+
+### White Coffee Corporation — new independent research-stage manufacturer screen
+
+**Publicly supported fit**
+
+- White Coffee's current official private-label page says it sources coffee, develops/customizes blends, handles branded labels and packaging, and offers direct-to-customer shipping. It lists whole-bean and ground retail formats from 10 oz to 5 lb, plus single-origin, flavored and decaf coffees.
+- The company publishes a Long Island City, New York address and `info@whitecoffee.com`. Its site identifies White Coffee Corporation as manufacturer and describes its facilities as SQF-certified; a separate quality page claims SQF Level 3, GMP and HACCP controls.
+- The official page says private-label work may be contract-based or as-needed, samples are offered, MOQs vary by product/packaging, production normally takes several weeks, and payment terms are set during consultation.
+- These are unverified public claims, not a Rising Son quote, service-level agreement, facility certificate, food licence, FDA-registration record, insurance evidence or contract. “Direct-to-customer shipping” is not yet proven to mean blind individual-order fulfillment with Rising Son presentation and no inventory commitment.
+
+**Sensory and economics screen**
+
+- Publicly listed decaf, whole-bean and ground capabilities support an Original/Decaf inquiry, but no reviewed page identifies a year-round pair matching Rising Son's full sensory target.
+- No complete public unit quote, setup/artwork/label cost, pick/pack fee, one-/two-/three-bag zone shipping table, storage rate, recurring charge, order-level minimum, quote validity or price-change rule was found.
+- Flavored coffee is optional. If offered, ingredients, sub-ingredients, carriers, processing aids, allergens and shared-equipment controls remain mandatory evidence rather than marketing assumptions.
+
+**Mandatory gaps before qualification**
+
+White Coffee must provide the exact contracting party and all manufacturer/roaster/packer/warehouse/distributor/shipper roles; every facility used for Rising Son; applicable food licences and FDA status; a current SQF certificate with holder, site, scope, audit date and expiry; food-safety, preventive-controls, sanitation and allergen summaries; finished-lot-to-order traceability; recall/withdrawal procedure, contacts and latest mock-recall result; current products/completed-operations COI with limits, exclusions and expiry; additional-insured capability; indemnity; and written allocation of specifications, label compliance, claims, defects, allergens, recall costs and customer remedies.
+
+A written quote must confirm exact Original and Decaf recommendations; whole-bean/ground formats and weights; sample cost and shipping; every unit, bag, valve, label, artwork, proof, setup, changeover, storage, pick/pack, integration and recurring cost; SKU/order/month minimums; blind individual DTC presentation; shipping zones and surcharges; normal/peak SLA; subscriptions; payment timing; cancellations; stockouts/substitutions; and remedies for loss, damage, wrong/stale product, roast/grind defects, label errors and missed SLA.
+
+### Decision state and controlled next action
+
+- Verified primary: **none**.
+- Verified contingency 1: **none**.
+- Verified contingency 2: **none**.
+- Berk's Beans, Ross Street Roasting and Raptis remain the first controlled new-outreach order. Temecula and CoffeeAM remain held for hosted-thread review. Roastify remains unresolved. Cerca and White Coffee are independent research-stage screens behind the controlled queue; neither is a selection or verified backup.
+- The White Coffee qualification draft is held for `info@whitecoffee.com`. It must not be sent until the hosted Inbox and Sent folders are reviewed for duplicates, the current recipient is reverified and a received-header self-test proves exactly `From: hello@therisingsoncoffee.com`.
+
+First-party sources reviewed 2026-11-29:
+
+- https://whitecoffee.com/services/private-labeling/
+- https://whitecoffee.com/services/white-label-coffee/
+- https://whitecoffee.com/sqf-certified/
+- https://whitecoffee.com/quality-control/
+- https://whitecoffee.com/contact-us/
