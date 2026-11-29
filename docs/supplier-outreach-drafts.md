@@ -1835,3 +1835,42 @@ hello@therisingsoncoffee.com
 https://therisingsoncoffee.com/
 
 **Hold control:** Do not send from connected Gmail or submit Cerca's public form. Before outreach, authenticate the hosted `hello@therisingsoncoffee.com` mailbox, search its complete Inbox and Sent history for Cerca Coffee, Next Block and `cercacoffee.com`, reverify the official recipient, and prove with a received-header self-test that the delivered From identity is exactly `hello@therisingsoncoffee.com`. If a prior thread exists, send only a narrowed in-thread request. Do not install the Shopify app, create an account, order a sample, enter payment information, accept terms or promise volume.
+
+
+## White Coffee Corporation — qualification request (HOLD — hosted mailbox required; prepared 2026-11-29)
+
+**Intended sender:** authenticated hosted `hello@therisingsoncoffee.com` only  
+**Recipient:** `info@whitecoffee.com` — published on White Coffee's official contact page; reverify before use  
+**Subject:** Rising Son Coffee — Original + Decaf private-label direct-fulfillment qualification
+
+Hello White Coffee team,
+
+Rising Son Coffee is qualifying suppliers for a Florida-based online private-label coffee launch with no home food handling. The supplier must source and roast the coffee, apply compliant Rising Son-branded packaging and labeling, store all coffee and packaging inputs or roast to order, maintain batch-to-customer traceability, and blind-ship individual customer orders directly nationwide.
+
+Our Founding 40 begins as a free reservation and feedback program before we present a verified commercial offer and any qualifying future purchase. It is not a preorder or volume commitment.
+
+The planned launch is Original and Decaf, with whole-bean and ground variants when supported by verified economics. Our Original target is a rich, bright aroma, low perceived acidity and bitterness, earthy tones, strong smooth full flavor and a clean aftertaste. The Decaf should be as close to the Original as practical.
+
+Your public materials describe private-label sourcing, roasting, custom packaging/labeling, whole-bean and ground formats, decaf, direct-to-customer shipping and SQF-certified manufacturing. Please confirm the exact program available to a startup selling individual online orders and provide:
+
+1. **Products and samples** — recommend the best year-round Original and Decaf pair; state origin/blend, roast, tasting profile, perceived acidity/bitterness, decaffeination process and evidence, seasonality/substitution policy, whole-bean and ground options, grind choices, net weights, shelf life, roast/best-by practice and lot coding. Quote a paired sample set and shipping. Do not send or charge anything without separate written authorization.
+2. **Complete economics** — itemize coffee, grinding, bag/valve, label/printing, artwork/proof/setup/changeover, filling, inserts, storage, pick/pack, integration, account, recurring, termination and unused-material costs. State every minimum by coffee, SKU, grind, label run, order and month; quote validity and price-change notice.
+3. **Shipping and SLA** — confirm whether you blind-fulfill one customer order at a time rather than only bulk-direct shipping. Quote all-in one-, two- and three-bag rates to ZIP 33325 and representative nearby, central and distant U.S. zones, with carrier/service, packed weights, PO boxes, Alaska/Hawaii/territories, residential/remote/fuel/peak surcharges, normal/peak lead times and cutoffs.
+4. **Fulfillment and presentation** — explain manual, Shopify, API, CSV or other order intake; subscriptions; tracking; stockouts/substitutions; edits/cancellations; address errors; undeliverables; returns and escalation. Confirm what appears on the parcel, packing slip, return address, customer emails and card statement, and whether Rising Son branding remains exclusive.
+5. **Legal parties and facilities** — identify the exact contracting entity and every entity that sources, roasts/manufactures, grinds, packs, warehouses, distributes and ships; each facility name and street location; applicable state/local food licences and inspection evidence; FDA food-facility registration status or exemption. Please do not send confidential FDA credentials.
+6. **Mandatory safety and traceability** — provide the current SQF certificate showing holder, site, scope, issuer, certificate number, audit/issue date and expiration, plus food-safety/preventive-controls and sanitation summaries, responsible personnel, supplier approval, pest/foreign-material controls, allergen/cross-contact controls, finished-product release, green-coffee through finished-lot and customer-order traceability, record retention, recall/withdrawal procedure and contacts, notification timing and latest mock-recall result.
+7. **Insurance and responsibility allocation** — provide a current products/completed-operations COI showing named insured, carrier, limits, territory, exclusions and expiration; whether Rising Son can be named additional insured and at what cost; proposed indemnity; and written allocation for specifications, compliant-label drafting/review, product claims, defects, allergens, carrier events, recall decision/execution/cost, customer notice and refunds/replacements.
+8. **Labels, remedies and payment terms** — provide a representative final-label proof and identify who approves statement of identity, U.S./metric net quantity, responsible-firm/manufacturer wording and address, ingredients/allergens, claims, best-by date and lot code. State remedies for loss/damage, wrong/stale product, roast/grind defects, label errors and missed SLA, plus billing timing, deposits, credit terms, cancellations and replacement policy.
+
+If flavored coffee is offered, separately identify every ingredient and sub-ingredient, natural/artificial flavor status, carriers, processing aids, allergen declarations, shared-equipment/cross-contact controls and exact label treatment. Flavors are optional and not required for launch.
+
+Please distinguish mandatory legal and food-safety controls from optional audits, sustainability programs and certifications. For every optional certificate, include holder, facility/product scope, issuer, certificate number, issue date and expiration.
+
+We are comparing programs and have not authorized a sample, account, card, artwork upload, order, payment, terms acceptance, agreement, product selection or volume commitment.
+
+Thank you,  
+Rising Son Coffee  
+hello@therisingsoncoffee.com  
+https://therisingsoncoffee.com/
+
+**Hold control:** Do not send from connected Gmail or submit White Coffee's public form. Before outreach, authenticate the hosted `hello@therisingsoncoffee.com` mailbox, search its complete Inbox and Sent history for White Coffee, White Coffee Corporation and `whitecoffee.com`, reverify the official recipient, and prove with a received-header self-test that the delivered From identity is exactly `hello@therisingsoncoffee.com`. If a prior thread exists, send only a narrowed in-thread request. Do not order samples, create an account, enter payment information, accept terms or promise volume.
