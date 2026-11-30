@@ -82,6 +82,31 @@ Last structured: 2026-11-30
 - Insurance review remains separated into three questions. No controlling Florida or federal authority located in the 2026-11-30 review established a universal general-liability or product-liability insurance mandate for this exact model. Florida DFS materials identify workers’ compensation as legally required for covered employers and discuss other business coverage as risk protection; SBA lists general/product liability among common coverage after legally required insurance. This is not a final legal opinion and does not resolve supplier, platform, lease or contract requirements. Prudent products/completed-operations coverage and actual comparable quotes remain open. Official references: https://www.myfloridacfo.com/division/wc/employer and https://www.sba.gov/counseling/launch-your-business/ .
 - Automation capacity review found four enabled, active, nonredundant core tasks: Original Trend Content, Launch Ops, Supplier/Product and Finance. CRM, growth and prior DNS/mail watchers remain paused. No task was paused, restored or swapped because there is no idle enabled task and no higher-value temporary task requires a slot.
 
+
+## Compact command center — 2026-11-30
+
+### Verified state / substantive changes
+- Supplier and Finance confirm **no verified primary, contingency 1 or contingency 2**, no supplier-issued complete Original/Decaf quote and no complete delivered-cost economics.
+- White Coffee Corporation is a research-stage public-capability screen only. Its public private-label, direct-ship, Decaf and food-safety claims are not a Rising Son quote or current certificate, COI, facility-registration, final-label or blind-fulfillment proof.
+- Connected Gmail showed no new supplier reply after 2026-11-28. Known CoffeeAM and Temecula replies remain in the separate hosted mailbox and must be reviewed before follow-up. No outreach, sample order, payment, agreement, product selection or volume commitment occurred.
+- Infrastructure, DNS and checkout gates were reverified above. No web, DNS, payment or automation setting was changed.
+
+### Blocking evidence
+- Hosted `hello@therisingsoncoffee.com` Inbox/Sent access, duplicate reconciliation and a received-header self-test proving the delivered From identity.
+- Complete SKU-specific Original/Decaf quote and terms, including product, packaging, label, setup, storage, pick/pack, integration, subscription, shipping/surcharges, payment, SLA, substitution and replacement inputs.
+- Supplier legal/facility roles and licences/FDA status; food-safety/allergen controls; lot-to-customer traceability; recall procedure/contact/mock-recall result; current audit certificates with scope/expiry; products/completed-operations COI; additional-insured/indemnity; final label and written responsibility allocation.
+- Written FDACS model classification and any exact permit/fee/renewal; insurer-issued comparable indications with premium, deductible/SIR, limits, exclusions, nationwide eligibility and optional recall/cyber.
+
+### Locked owner decisions / operating gates
+- Checkout stays disabled; no paid coffee orders before verified supplier economics, compliant final label, written FDACS classification and an explicit insurance decision.
+- Do not select a final product/supplier, order paid samples, accept terms, form an entity, bind insurance or publish unverified product, price or shipping claims.
+- Continue the supplier-roasted, Rising Son-branded, supplier-packaged/stored/direct-to-customer model; no home handling.
+
+### Next three priorities
+1. Restore authenticated hosted-mailbox visibility, prove delivered `From: hello@therisingsoncoffee.com`, and reconcile CoffeeAM/Temecula plus Inbox/Sent before outreach.
+2. Obtain FDACS’s written classification for ZIP 33325/Broward and one complete supplier quote/evidence package; continue until two viable backups are documented.
+3. Use verified supplier/FDACS facts to obtain comparable insurer indications and finish delivered COGS, margin, bag-size, Founding 40 tumbler and cash-to-open scenarios before pricing or insurance decisions.
+
 ## YELLOW — waiting / verification
 - Mail visibility: rechecked 2026-09-27; a targeted recent-message search found no FDACS, CoffeeAM, Temecula, PPIB/insurance or delivery-failure messages in the connected Gmail account. The connector accesses only `therisingsoncoffee@gmail.com`, while `hello@therisingsoncoffee.com` is a distinct Porkbun hosted IMAP mailbox that appears in the owner's Gmail phone app. The hosted mailbox has supplier and FDACS replies absent from connector search. Set a Porkbun webmail filter (Settings > Filters > Create) that keeps messages in hosted inbox and forwards copies to Gmail; then verify with a unique inbound test and confirm full original sender/attachments are preserved. Do not change MX/SPF/DKIM or redirect ownership. Porkbun documents this at https://kb.porkbun.com/article/290-how-to-redirect-a-porkbun-hosted-email-account-to-another-email-address . Attempted webmail access in the agent browser on 2026-09-23 returned 403 Forbidden, so filter is NOT configured or tested. Gmail POP fetching is being phased out; do not use it as the durable solution. Existing hosted messages need separate review/backfill.
 - FDACS replied asking for county and ZIP. Owner supplied 33325 (Broward County) on 2026-09-23; a reply from the hosted mailbox remained unverified as of 2026-09-27. This ZIP is current operating locality, not an LLC principal-office street address.
