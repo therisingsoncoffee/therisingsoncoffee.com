@@ -388,3 +388,34 @@ First-party sources reviewed 2026-11-29:
 - https://whitecoffee.com/sqf-certified/
 - https://whitecoffee.com/quality-control/
 - https://whitecoffee.com/contact-us/
+
+
+## JavaMania Partner Connect — research-stage contingency screen (2026-11-30)
+
+**Decision state:** newly screened and inquiry-ready; not contacted, not selected, and not a verified primary or contingency.
+
+**Publicly supported fit**
+
+- JavaMania's current official Partner Connect page says it roasts to order, prints the partner's brand on the bag and packing slip, uses a plain supplier-free presentation, and ships within one business day. It publishes no monthly, setup, integration or onboarding fee and says there is no contract.
+- Public reference pricing is 50% of the retail price currently shown on JavaMania's catalog. Its examples include 12 oz coffees at approximately $9.50–$13.00 before shipping. Published average shipping examples are approximately $6.70 for one bag, $9.80 for two or three bags and $10.30 for four bags. These are advertised references, not a Rising Son quote or guaranteed rate.
+- The public program lists 12 oz, 2 lb and 5 lb valved matte-black bags; whole bean and ground products; more than 100 catalog coffees; and Swiss Water Process decaf. The Mexico Altura page publicly describes a medium coffee with chocolate/almond/brown-sugar notes and a decaf option, making it a possible Original/Decaf pairing screen only. No product has been selected or taste-verified.
+- The official contact page publishes `info@javamania.com` and 527 3rd Street, Libertyville, Illinois 60048. The dropship page claims production in an FDA-registered facility and prints a registration number, but this is a supplier claim rather than independent documentary proof.
+
+**Mandatory gaps before qualification**
+
+JavaMania must identify the contracting entity and every roaster, manufacturer, packer, warehouse, distributor and shipper; confirm all facilities used for Rising Son; and provide applicable food licences and FDA registration evidence. It must provide current food-safety/preventive-controls, sanitation and allergen summaries; any applicable audit or certification with site, scope and expiry; finished-lot-to-order traceability; recall/withdrawal procedure, contacts and latest mock-recall result; current products/completed-operations COI with limits, exclusions and expiry; additional-insured capability; indemnity; and written allocation for specifications, label compliance, claims, allergens, defects, recall costs and customer remedies.
+
+A Rising Son quote must confirm the recommended Original and closest Decaf; exact whole-bean/ground formats; sample terms; every coffee, bag, valve, label, artwork, proof, setup, changeover, storage, pick/pack, integration and recurring cost; SKU/order/month minimums; exact nationwide zone rates and surcharges; normal and peak SLA; subscriptions and static-site/manual-order compatibility; payment timing; cancellations; stockouts/substitutions; and remedies for loss, damage, wrong/stale product, roast/grind defects, label errors and missed SLA. For any flavored coffee, require full ingredients, sub-ingredients, carriers, processing aids, allergens and shared-equipment controls.
+
+**Correspondence control**
+
+- Connected Gmail was searched for JavaMania and shows no prior thread. The repository also had no prior JavaMania entry.
+- This does not inspect the separately hosted `hello@therisingsoncoffee.com` Inbox or Sent folder. The held inquiry must not be sent until that mailbox is accessible, its history is checked for duplicates and a received-header test proves exactly `From: hello@therisingsoncoffee.com`.
+- No account, app installation, sample, purchase, payment method, contract, product selection or volume promise was made.
+
+First-party sources reviewed 2026-11-30:
+
+- https://javamania.com/pages/dropship
+- https://javamania.com/pages/your-brand-not-ours
+- https://javamania.com/pages/contact-us
+- https://javamania.com/products/mexico
