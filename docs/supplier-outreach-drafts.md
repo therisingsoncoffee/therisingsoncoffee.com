@@ -1874,3 +1874,37 @@ hello@therisingsoncoffee.com
 https://therisingsoncoffee.com/
 
 **Hold control:** Do not send from connected Gmail or submit White Coffee's public form. Before outreach, authenticate the hosted `hello@therisingsoncoffee.com` mailbox, search its complete Inbox and Sent history for White Coffee, White Coffee Corporation and `whitecoffee.com`, reverify the official recipient, and prove with a received-header self-test that the delivered From identity is exactly `hello@therisingsoncoffee.com`. If a prior thread exists, send only a narrowed in-thread request. Do not order samples, create an account, enter payment information, accept terms or promise volume.
+
+
+## Held draft — JavaMania Partner Connect (prepared 2026-11-30)
+
+**Recipient:** `info@javamania.com`  
+**Subject:** Rising Son Coffee — private-label direct-fulfillment qualification request  
+**Send control:** Hold. Send only from the authenticated hosted `hello@therisingsoncoffee.com` mailbox after Inbox/Sent duplicate review and a received-header self-test proving that exact delivered From identity. Do not use Gmail.
+
+Hello JavaMania team,
+
+Rising Son Coffee is evaluating a roasting and fulfillment partner for two initial products: an Original and a Decaf available whole bean and ground. Our operating model requires the supplier to source and roast the coffee; apply Rising Son-branded compliant packaging and labeling; warehouse finished goods or fulfill roast-to-order; maintain batch traceability; and ship blind directly to individual U.S. customers. Rising Son will not handle coffee at home.
+
+Our Original target is a rich, bright aroma with low perceived acidity and bitterness, earthy tones, strong smooth full flavor and a clean aftertaste. The Decaf should be as close to the Original as practical. Please recommend the closest year-round pairing and explain the decaffeination method.
+
+Before any commercial decision, please provide:
+
+1. **Products and samples:** recommended Original and Decaf; tasting notes, origins, roast levels and availability; whole-bean and ground choices; bag sizes; sample cost and shipping; and whether any sample cost is credited later.
+2. **Complete economics:** coffee, bag, valve, label, artwork, proof, setup, changeover, storage, pick/pack, insert, integration, platform and recurring costs; SKU/order/month minimums; payment timing; quote validity and price-change rules.
+3. **Fulfillment:** confirmation of blind individual-order shipping with Rising Son shown on the bag, packing slip and return identity; one-, two- and three-bag shipping rates by zone plus residential, fuel, remote-area and holiday surcharges; normal and peak lead times; subscriptions; Shopify and non-Shopify/manual-order options; tracking; cancellations, returns, stockouts and substitutions.
+4. **Quality remedies:** written policy for lost, damaged, wrong, stale, mislabeled, misground or roast-defective product and missed fulfillment commitments.
+5. **Legal roles and facilities:** the exact contracting entity; who legally sources, roasts/manufactures, packs, warehouses, distributes and ships; every facility name and address used for Rising Son; applicable state/local food licences; and FDA registration status with supporting evidence.
+6. **Food safety:** food-safety/preventive-controls, sanitation and allergen-control summaries; applicable third-party audits or certifications with certificate holder, site, scope, audit date and expiry; finished-lot-to-customer traceability; recall/withdrawal procedure and contacts; and the latest mock-recall result.
+7. **Insurance and responsibility:** current products/completed-operations COI with limits, exclusions and expiry; ability and cost to name Rising Son as additional insured; indemnity terms; and allocation of responsibility for specifications, label compliance, claims, allergens, defects, withdrawals/recalls and customer remedies.
+8. **Label evidence:** a representative final label proof showing statement of identity, net quantity, responsible-firm wording/address, ingredients/allergens where applicable, claims, best-by treatment and lot code.
+9. **Flavored products, if offered later:** complete ingredients and sub-ingredients, natural/artificial flavor status, carriers, processing aids, allergen statement and shared-equipment/cross-contact controls.
+
+Rising Son's Founding 40 is a free reservation program before any verified commercial offer. Any tumbler or other benefit would follow a future qualifying purchase under disclosed final terms; it is not a volume commitment and no paid orders are being accepted now.
+
+Please send documents or links where possible and clearly identify any item that is unavailable or only available after an NDA.
+
+Thank you,  
+Rising Son Coffee  
+hello@therisingsoncoffee.com  
+https://therisingsoncoffee.com
