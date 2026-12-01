@@ -1,6 +1,6 @@
 # Rising Son Coffee — Launch Readiness
 
-Last structured: 2026-11-30
+Last structured: 2026-12-01
 
 ## GREEN — completed / proven
 - Custom-domain HTTPS enabled in GitHub Pages by owner on 2026-09-22; independently reverified 2026-09-27: HTTPS apex, `/founding40/`, `/robots.txt` and `/sitemap.xml` returned `200`; HTTP apex and HTTPS `www` resolved to the HTTPS apex with valid certificate verification.
@@ -106,6 +106,41 @@ Last structured: 2026-11-30
 1. Restore authenticated hosted-mailbox visibility, prove delivered `From: hello@therisingsoncoffee.com`, and reconcile CoffeeAM/Temecula plus Inbox/Sent before outreach.
 2. Obtain FDACS’s written classification for ZIP 33325/Broward and one complete supplier quote/evidence package; continue until two viable backups are documented.
 3. Use verified supplier/FDACS facts to obtain comparable insurer indications and finish delivered COGS, margin, bag-size, Founding 40 tumbler and cash-to-open scenarios before pricing or insurance decisions.
+
+## Launch infrastructure check — 2026-12-01
+- Live browser verification confirmed the HTTPS apex homepage and `/founding40/` render successfully. HTTP apex and HTTPS `www` both resolve to `https://therisingsoncoffee.com/`.
+- Live Home canonical is `https://therisingsoncoffee.com/`; live Founding 40 canonical is `https://therisingsoncoffee.com/founding40/`. Live `robots.txt` allows crawling, disallows `/thanks.html` and names the HTTPS-apex sitemap. Live `sitemap.xml` lists Home, Founding 40, Story, Privacy and Terms.
+- The live homepage still exposes a disabled **Checkout Locked** control and states that no orders or payments are being accepted. Repository `checkout-config.js` remains `enabled: false` with an empty payment link.
+- GitHub reports Pages enabled for the public repository; repository `CNAME` and the live custom-domain routing remain consistent with the apex site. Google Public DNS returned all four GitHub Pages apex A records and the `www` CNAME `therisingsoncoffee.github.io.`.
+- Mail DNS is intact: MX `10 fwd1.porkbun.com.` and `20 fwd2.porkbun.com.`; SPF `v=spf1 include:_spf.porkbun.com ~all`; selector `default` DKIM TXT present; DMARC policy `p=quarantine`. No Pages, DNS, MX, SPF, DKIM, DMARC, checkout or payment setting was changed.
+- Automation capacity review found fourteen tasks: four enabled core tasks, six paused and four completed. The enabled Launch Ops, Supplier/Product, Finance and Original Trend Content tasks are active and nonredundant. No task was paused, restored, created or swapped because no idle enabled task or higher-value temporary slot need was identified.
+
+## Compact command center — 2026-12-01
+
+### Verified facts / changes
+- **Launch gate: RED for paid orders.** Checkout remains disabled pending verified supplier economics, supplier-reviewed compliant final labels, written FDACS classification, an explicit insurance decision and owner authorization.
+- **Supplier reconciliation:** JavaMania Partner Connect was added after the prior command-center refresh as a research-stage screen. Its public materials describe 12 oz/2 lb/5 lb sizes, a 50%-of-current-retail coffee-cost rule, no public catalog-order MOQ, included partner labeling, actual-carrier shipping and one-business-day handling. These are public screening claims—not a Rising Son quote, sensory approval, compliance file, COI, final-label approval or proof of legal roles. Verified primary: none; verified contingency 1: none; verified contingency 2: none.
+- **Finance reconciliation:** no supplier-issued complete Original/Decaf quote, regulator-issued classification or insurer-issued Rising Son indication was added. Delivered COGS, margins, final bag-size economics, Founding 40 tumbler cost, cash-to-open, break-even, subscription economics and final prices remain unverified.
+- **Regulatory:** Florida section 500.12 and FDACS general permit materials do not classify this exact Florida online seller with all sourcing, roasting, Rising Son packaging, storage and direct shipping performed by the supplier and no home handling. Written FDACS classification, permit status, exact fee and renewal term remain pending and unbudgeted.
+- **Insurance:** no reviewed controlling Florida or federal authority establishes a universal requirement for this exact model to purchase general or product liability insurance. That limited research finding does not resolve tort exposure, supplier/platform contract requirements or prudent products/completed-operations protection; insurer-issued comparable indications remain missing.
+- **Supplier compliance evidence missing:** legal manufacturer/packer/distributor and facility identity; applicable licences/FDA status; food-safety and allergen controls; lot-to-customer traceability; recall procedure/contact and mock-recall evidence; current audit certificates with scope/expiry where applicable; products/completed-operations COI; additional-insured and indemnity terms; final label and written allocation of label/recall responsibility.
+
+### Exact blockers
+1. Supported access to hosted `hello@therisingsoncoffee.com` Inbox/Sent, duplicate-thread reconciliation and a received-header self-test proving delivered From identity.
+2. Written FDACS classification for Broward County / ZIP 33325 with exact permit, fee and renewal term if applicable.
+3. One complete supplier-issued primary package plus two independently viable contingencies, followed by quote-level economics, final-label review and insurer-issued comparable indications.
+
+### Owner decisions
+- **No new decision required today.** Keep checkout disabled.
+- Later, after evidence is complete: select supplier/products, decide insurance scope, approve final prices/Founding 40 offer and explicitly authorize commercial launch.
+
+### Next three priorities
+1. Restore hosted-mailbox visibility and reconcile FDACS, CoffeeAM, Temecula, insurance and delivery-failure threads before duplicate outreach.
+2. Obtain and archive FDACS's written exact-model classification and one complete supplier quote/evidence package while continuing qualification to two backups.
+3. Convert verified supplier and regulatory inputs into delivered unit economics, final-label approval, Founding 40 tumbler/cash scenarios and comparable insurance indications.
+
+### Owner decision log
+- No spend, signature, entity formation, permit application, supplier selection, insurance binding, payment activation, checkout change, DNS change or commercial promise occurred.
 
 ## YELLOW — waiting / verification
 - Mail visibility: rechecked 2026-09-27; a targeted recent-message search found no FDACS, CoffeeAM, Temecula, PPIB/insurance or delivery-failure messages in the connected Gmail account. The connector accesses only `therisingsoncoffee@gmail.com`, while `hello@therisingsoncoffee.com` is a distinct Porkbun hosted IMAP mailbox that appears in the owner's Gmail phone app. The hosted mailbox has supplier and FDACS replies absent from connector search. Set a Porkbun webmail filter (Settings > Filters > Create) that keeps messages in hosted inbox and forwards copies to Gmail; then verify with a unique inbound test and confirm full original sender/attachments are preserved. Do not change MX/SPF/DKIM or redirect ownership. Porkbun documents this at https://kb.porkbun.com/article/290-how-to-redirect-a-porkbun-hosted-email-account-to-another-email-address . Attempted webmail access in the agent browser on 2026-09-23 returned 403 Forbidden, so filter is NOT configured or tested. Gmail POP fetching is being phased out; do not use it as the durable solution. Existing hosted messages need separate review/backfill.
