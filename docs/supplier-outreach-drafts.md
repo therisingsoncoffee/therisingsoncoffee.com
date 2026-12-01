@@ -796,7 +796,7 @@ hello@therisingsoncoffee.com
 **Hold note:** Do not send through Gmail or a website contact form. Send only from an authenticated hosted `hello@therisingsoncoffee.com` mailbox after rechecking its sent folder and the tracker for prior contact.
 
 
-## Berk's Beans Coffee — revalidated 2026-11-22 — HELD; HOSTED MAIL REQUIRED
+## Berk's Beans Coffee — revalidated 2026-12-01 — HELD; HOSTED MAIL REQUIRED
 
 **Intended recipient:** BeanTeam@BerksBeans.com  
 **Subject:** Rising Son Coffee — private-label Original, matching Decaf and dropship qualification
@@ -807,7 +807,7 @@ Rising Son Coffee is evaluating roasting and fulfillment partners for a prelaunc
 
 Reserva Andina Tuxedo Roast appears to be a strong preliminary Original match for our target: rich/bright aroma, low perceived acidity and bitterness, earthy depth, strong smooth full flavor and a clean aftertaste. Reserva Andina Tuxedo Roast Decaf appears to be a promising matching Swiss Water Process Decaf. Please confirm that both exact coffees are available through your private-label dropship program in 12 oz whole-bean and ground formats, and recommend any closer year-round pairing.
 
-Your current public dropship page advertises $13/lb house blends ($9.75 per 12 oz), a $1 private-label bagging/label fee, $3.50 pick/pack per order, actual carrier shipping, a six-bag initial private-label setup and later one-bag dropship orders. An earlier public screen showed a $150 first-order minimum and a separate $0.50 back-label charge, but those figures are not shown on the page rechecked November 22, 2026. These are public screening terms, not a Rising Son quote. Please reconcile the changed terms and provide a current written Rising Son quote confirming:
+Your current official dropship page advertises $13/lb house blends ($9.75 per 12 oz), a $1 private-label bagging/front-label fee, $3.50 pick/pack per order, actual carrier shipping, a six-bag initial private-label setup and later one-bag dropship orders. Your separate official private-label page states a $150 first-order minimum, six bags per coffee per run, a separate $0.50 back-label fee, and a 50% deposit at proof approval with the balance due before bulk pickup or shipment. These may be program-specific terms, but the allocation is not clear. They are public screening terms, not a Rising Son quote. Please identify which terms govern Rising Son's one-order dropship model and provide a current written quote confirming:
 - the exact Original and Decaf costs in each supported whole-bean/ground format and size;
 - numeric MOQ by coffee, SKU and variant; whether Original/Decaf and whole-bean/ground variants combine; and whether any first-order dollar minimum still applies;
 - bag, front/back label, artwork, setup, custom-material storage and insert costs;
