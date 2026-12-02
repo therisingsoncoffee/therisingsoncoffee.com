@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-11-27 (America/New_York)_
+_Last updated: 2026-12-02 (America/New_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -419,3 +419,23 @@ First-party sources reviewed 2026-11-30:
 - https://javamania.com/pages/your-brand-not-ours
 - https://javamania.com/pages/contact-us
 - https://javamania.com/products/mexico
+
+## Supplier run — 2026-12-02
+
+### Mailbox and duplicate control
+- Connected `therisingsoncoffee@gmail.com` was searched for messages after 2026-12-01. No supplier, roaster, private-label, quote, COI, recall, traceability, FDACS or insurance result was found; no Berk's, Ross Street, Raptis, CoffeeAM, Temecula or JavaMania inbound result was found; and no sent message to Berk's, Ross Street or Raptis was found.
+- This does not inspect the separately hosted `hello@therisingsoncoffee.com` mailbox. Its Inbox/Sent, known CoffeeAM/Temecula replies and delivery-failure notice remain unreconciled, and the delivered From identity remains unproven. No email, web form, sample request, account, payment, agreement, product selection or volume promise occurred.
+
+### New research screen: The Flaming Bean Roastery
+- Public program pages state a $150 onboarding deposit including discovery/design and one demo product, a 12-unit minimum after demo approval, supplier-handled branding/packaging and retail-fulfillment capability. These are screening claims, not a Rising Son quote or authorization to spend.
+- Abyssal is a plausible Original screen based on its medium-dark, rich-cocoa, toasted-sweetness, soft-acidity, full-bodied and smooth positioning. No named current private-label Decaf SKU, decaffeination process or paired sample path was verified.
+- Public legal pages reference The Flaming Bean, The Flaming Bean LLC and Custom Coffees Ltd. The exact legal roaster/manufacturer, packer, warehouse/fulfillment provider, distributor, contracting entity and facility therefore remain unresolved.
+- Required food-licence/FDA evidence, food-safety/allergen controls, lot-to-customer traceability, recall procedure/contact, current audit evidence, products/completed-operations COI, additional-insured/indemnity terms, final-label allocation, quote-level economics, blind-shipping details and remedies remain missing.
+- The candidate is recorded as a research-stage screen only and does not alter the held queue: Berk's first, Ross Street second, Raptis third. Verified primary and both verified contingencies remain **none**.
+
+First-party sources reviewed 2026-12-02:
+- https://www.theflamingbean.com/pages/wholesale
+- https://www.theflamingbean.com/pages/shipping-policy
+- https://www.theflamingbean.com/products/abyssal-1
+- https://www.theflamingbean.com/policies/terms-of-service
+
