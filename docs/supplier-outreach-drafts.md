@@ -1908,3 +1908,37 @@ Thank you,
 Rising Son Coffee  
 hello@therisingsoncoffee.com  
 https://therisingsoncoffee.com
+
+## Held qualification draft — The Flaming Bean Roastery
+
+**Status:** prepared 2026-12-02; not sent. Use only the authenticated hosted `hello@therisingsoncoffee.com` mailbox after reviewing Inbox/Sent and proving the delivered From identity. Reconfirm the official recipient before sending; the public Terms page currently names `info@customroasted.net`.
+
+**Subject:** Original + Decaf private-label and blind DTC qualification
+
+Hello The Flaming Bean team,
+
+Rising Son Coffee is evaluating U.S. roasters for a Florida-based online private-label program. Our required model is supplier sourced and roasted, Rising Son branded and supplier packaged, stored or roasted to order, lot-traceable, and blind-shipped directly to individual customers. Rising Son will not roast, pack, store or ship coffee from a home.
+
+Our Founding 40 is a free reservation before a verified offer and optional qualifying purchase. It is not a volume commitment, and no paid orders are being accepted.
+
+Our Original target is a rich, bright aroma; low perceived acidity and bitterness; earthy tones; strong, smooth, full flavor; and a clean aftertaste. Decaf should be as close to Original as practical.
+
+Please provide or confirm:
+
+1. The closest Original and Decaf options; full tasting notes; Decaf method; whole-bean and ground/grind options; bag sizes; year-round availability; and paired sample terms. Please do not ship or charge a sample without separate approval.
+2. Complete current economics: coffee/product unit price, bag, label, packaging, artwork/setup, storage, pick/pack, inserts/kitting, shipping by zone/service/weight, integration, subscription or recurring charges, surcharges, taxes and every MOQ. Please explain exactly what the public $150 deposit and 12-unit minimum cover.
+3. Binding normal and peak lead times, order cutoffs, capacity, subscriptions/recurring-order support, integrations or manual ordering, payment terms, cancellations, stockout/substitution rules and remedies for lost, damaged, wrong, stale, roast/grind-defective, mislabeled or late orders.
+4. Written confirmation of blind direct-to-customer fulfillment and what appears on the shipping label, return address, packing slip, tracking notification and customer statement.
+5. The exact legal manufacturer/roaster, packer, warehouse/fulfillment provider, distributor and contracting/invoicing entity; each facility's legal name and address; and applicable food licences and FDA food-facility registration status. Please reconcile the public references to The Flaming Bean, The Flaming Bean LLC and Custom Coffees Ltd.
+6. Food-safety plan or summary, sanitation and allergen controls, lot/roast-date-to-customer traceability, recall/withdrawal procedure and contacts, latest mock-recall result, and any third-party audits/certifications with current documents, scope and expiration. Optional certifications should be identified separately from mandatory controls.
+7. Products/completed-operations COI with limits and expiration, ability/cost to name Rising Son additional insured, indemnity terms, and allocation of label compliance, product claims, defects, recall notification/expense and customer remedies.
+8. Your label-review process and a representative final label proof showing all elements the supplier supplies, verifies or requires.
+9. If flavored products are proposed, complete ingredients/sub-ingredients, flavor carriers, processing aids, allergen statements and shared-equipment/cross-contact controls.
+
+We are qualifying suppliers only. We are not authorizing setup fees, samples, purchases, contracts, product selection or volume commitments.
+
+Thank you,  
+Rising Son Coffee  
+hello@therisingsoncoffee.com  
+https://therisingsoncoffee.com
+
