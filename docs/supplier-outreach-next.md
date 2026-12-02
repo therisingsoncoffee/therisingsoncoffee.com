@@ -1,6 +1,6 @@
 # Supplier outreach: next send and controls
 
-Updated 2026-12-01. No supplier email was sent in this run.
+Updated 2026-12-02. No supplier email was sent in this run.
 
 ## Hard sender gate
 
@@ -17,7 +17,7 @@ The hosted mailbox is not accessible through the current tools. Do not use a sup
 5. Run a received-header self-test proving the delivered From identity is exactly `hello@therisingsoncoffee.com`.
 6. Do not send a duplicate or another unsolicited follow-up until existing threads are understood.
 
-Connected Gmail was searched on 2026-12-01. It contains no Berk's, Ross Street, Raptis or JavaMania conversation, no inbound reply to the prior Roastify inquiry, and no new supplier, FDACS, insurance, COI, recall or traceability message. This does not establish that the separate hosted mailbox has no replies.
+Connected Gmail was searched again on 2026-12-02. It contains no new supplier, roaster, private-label, quote, COI, recall, traceability, FDACS or insurance message after 2026-12-01; no Berk's, Ross Street, Raptis, CoffeeAM, Temecula or JavaMania inbound result; and no sent message to Berk's, Ross Street or Raptis. This does not establish that the separate hosted mailbox has no replies.
 
 ## Ranked held outreach queue after the hosted review
 
@@ -38,6 +38,14 @@ Send no more than one tailored initial inquiry at a time and record the exact pr
    - Its public pages conflict on minimums, monthly fees and program structure. Require a program-specific quote, exact Decaf pairing and full compliance/insurance evidence.
 
 The complete held drafts remain in `docs/supplier-outreach-drafts.md`.
+
+
+## Additional research screen — The Flaming Bean Roastery
+
+- Public evidence supports low-minimum private-label production, supplier handling of branding/packaging, a $150 onboarding deposit with one demo product, a 12-unit post-approval minimum and retail-fulfillment capability.
+- Abyssal is a plausible Original sensory screen, but no named current private-label Decaf SKU or process was verified.
+- Public legal pages reference The Flaming Bean, The Flaming Bean LLC and Custom Coffees Ltd.; the legal manufacturer/roaster, packer, distributor, contracting entity and operating facility therefore require written reconciliation.
+- This candidate is **not** promoted ahead of Berk's, Ross Street or Raptis and is not a viable contingency. A comprehensive held qualification draft was added to `docs/supplier-outreach-drafts.md`.
 
 ## Mandatory message scope
 
