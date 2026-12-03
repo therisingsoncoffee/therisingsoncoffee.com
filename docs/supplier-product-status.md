@@ -439,3 +439,22 @@ First-party sources reviewed 2026-12-02:
 - https://www.theflamingbean.com/products/abyssal-1
 - https://www.theflamingbean.com/policies/terms-of-service
 
+
+
+## Supplier run update — 2026-12-03
+
+### Mailbox control
+- Connected Gmail profile: \`therisingsoncoffee@gmail.com\`.
+- Gmail send-as list includes accepted alias \`Hello@therisingsoncoffee.com\`, but prior delivered messages substituted the Gmail identity. No supplier message was sent.
+- Fresh connected-Gmail review found the known September 23 outbound supplier messages and no inbound supplier response. The hosted Inbox/Sent folders remain inaccessible and must be reviewed before any new outreach.
+
+### Candidate evidence refreshed
+- **Berk's Beans:** strongest current independent-roaster screen, but not viable yet. Public pages continue to support branded roast-to-order DTC fulfillment and transparent advertised program costs; first-order minimum, back-label fee and deposit treatment conflict across official pages. Quote, paired sample approval, compliance documents, traceability/recall evidence, COI and contract allocations remain missing.
+- **Ross Street Roasting:** promising contingency screen, but not viable yet. Free samples, low nonnumeric minimums, supplier-coordinated packaging and platform-dependent individual DTC remain public claims. Complete unit/shipping economics and all compliance/insurance evidence remain missing.
+- **Raptis Coffee:** promising contingency screen, but not viable yet. Blind DTC and low setup costs remain public, but official pages conflict on whether monthly service is $0, $9 or $18. Exact Original/Decaf pairing, complete quote, compliance evidence, COI and binding responsibilities remain missing.
+
+### Viability count
+- Verified primary: **0**
+- Verified contingencies: **0**
+- Reason: none has complete written commercial terms, approved paired Original/Decaf samples, direct-fulfillment evidence, food-safety/traceability/recall documents, current products COI, label-responsibility allocation and binding remedies.
+
