@@ -1,6 +1,6 @@
 # Supplier outreach: next send and controls
 
-Updated 2026-12-02. No supplier email was sent in this run.
+Updated 2026-12-03. No supplier email was sent in this run.
 
 ## Hard sender gate
 
@@ -18,6 +18,15 @@ The hosted mailbox is not accessible through the current tools. Do not use a sup
 6. Do not send a duplicate or another unsolicited follow-up until existing threads are understood.
 
 Connected Gmail was searched again on 2026-12-02. It contains no new supplier, roaster, private-label, quote, COI, recall, traceability, FDACS or insurance message after 2026-12-01; no Berk's, Ross Street, Raptis, CoffeeAM, Temecula or JavaMania inbound result; and no sent message to Berk's, Ross Street or Raptis. This does not establish that the separate hosted mailbox has no replies.
+
+## 2026-12-03 read-only mailbox and official-page audit
+
+- Gmail still authenticates as \`therisingsoncoffee@gmail.com\`. It lists \`Hello@therisingsoncoffee.com\` as an accepted send-as alias, but this does not cure the prior delivered-identity substitution; Gmail remains prohibited for supplier sending.
+- The connected Gmail history contains the September 23 outbound inquiries to Temecula, CoffeeAM, Liberty Beans, La Vela, Koffee Kult, Luna Gourmet, Roastify, Brandywine, El Dorado, Capital City and Ghost Roast. A fresh inbound search found no supplier response in connected Gmail. The separate hosted mailbox remains authoritative and inaccessible here.
+- Berk's Beans official dropship and private-label pages were rechecked on 2026-12-03. They continue to support roast-to-order branded direct fulfillment from Concord, California, a six-bag initial setup followed by one-bag dropship orders, 48-hour fulfillment, weekly billing, $9.75 advertised coffee cost per 12 oz house-blend bag, $1 branded bag/label fee, $3.50 pick/pack and actual postage. The separate private-label page still states a $150 first-order minimum, six bags per coffee per run, $0.50 back-label fee and 50% deposit; written reconciliation is mandatory.
+- Ross Street's official co-manufacturing page was rechecked on 2026-12-03. It continues to state free samples, low but nonnumeric minimums, 1–3 week white-label timing, 6–10 week custom timing and individual DTC shipping depending on platform. Complete economics and evidence remain missing.
+- Raptis official pages were rechecked on 2026-12-03. The dropship page states a $1.50/package fee and $0 monthly fee, while the custom-item page states $9 automated or $18 standard monthly service. This unresolved official-page conflict must be reconciled in writing before viability.
+- Comprehensive held drafts for all three candidates already exist in \`docs/supplier-outreach-drafts.md\`; no duplicate drafts or unsolicited follow-ups were created.
 
 ## Ranked held outreach queue after the hosted review
 
