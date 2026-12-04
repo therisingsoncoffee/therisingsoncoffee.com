@@ -1,6 +1,6 @@
 # Rising Son Coffee — Launch Readiness
 
-Last structured: 2026-12-03
+Last structured: 2026-12-04
 
 ## GREEN — completed / proven
 - Custom-domain HTTPS enabled in GitHub Pages by owner on 2026-09-22; independently reverified 2026-09-27: HTTPS apex, `/founding40/`, `/robots.txt` and `/sitemap.xml` returned `200`; HTTP apex and HTTPS `www` resolved to the HTTPS apex with valid certificate verification.
@@ -1493,3 +1493,40 @@ Official sources reviewed 2026-11-29:
 
 - No spend, signature, entity formation, permit application, supplier selection, insurance binding, payment activation, checkout change or commercial promise occurred.
 - Preserve the launch gate: accept no paid order until supplier economics, compliant label, regulatory classification, insurance decision and explicit owner authorization are complete.
+
+## Command center — 2026-12-04
+
+### Verified facts and changes
+
+- **Live HTTPS and routing:** browser verification confirmed the HTTPS apex homepage and Founding 40 page load successfully. Both `http://therisingsoncoffee.com/` and `http://www.therisingsoncoffee.com/` terminate at `https://therisingsoncoffee.com/`; HTTPS `www` also terminates at the apex.
+- **Canonical, crawl and mixed-content controls:** live Home canonical is `https://therisingsoncoffee.com/`; Founding 40 canonical is `https://therisingsoncoffee.com/founding40/`. `robots.txt` allows public crawling, blocks only `/thanks.html` and points to the apex sitemap. The sitemap lists Home, Founding 40, Story, Privacy and Terms. No `http:` source or link was found in the live homepage DOM.
+- **Checkout:** live checkout remains disabled and visibly says **Checkout Locked** and “No orders or payments are being accepted.” Repository `checkout-config.js` remains `enabled: false` with an empty `paymentLink`.
+- **Pages and DNS inspected before edit:** repository `CNAME` remains `therisingsoncoffee.com`. Google Public DNS returned the four GitHub Pages apex A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` CNAME remains `therisingsoncoffee.github.io`. Porkbun MX remains `fwd1.porkbun.com` priority 10 and `fwd2.porkbun.com` priority 20. SPF remains `v=spf1 include:_spf.porkbun.com ~all`; selector `default` DKIM resolves; DMARC remains `p=quarantine`. No Pages or DNS record was changed.
+- **Founding 40:** public copy still states that reservation is free, is not a preorder, investment or purchase commitment, and that the verified product, price, shipping, fulfillment terms and Founding benefit will be shown before a purchase decision. The form was inspected but not resubmitted, avoiding a duplicate test reservation.
+- **Supplier coordination:** the 2026-12-04 supplier audit added Dose Coffee as a research-stage screen only; its public evidence does not establish the required stored, blind individual-DTC model. Berk's Beans, Ross Street Roasting and Raptis Coffee remain the ranked held qualification queue. Verified primary: **0**; verified contingencies: **0**. No outreach, sample, account, payment, contract or product selection occurred.
+- **Finance coordination:** no supplier-issued Original/Decaf quote, insurer-issued indication or written FDACS classification has been archived. Final delivered COGS, margins, bag-size choice, Founding 40 tumbler economics, cash-to-open, break-even, subscription economics and prices remain UNKNOWN.
+- **Regulatory and insurance:** FDACS has not issued a written model-specific classification. No reviewed Florida or federal primary authority establishes a universal general- or product-liability purchase mandate for this exact no-home-handling model; this remains an evidence-limited operational finding, not legal clearance. Supplier/platform contract requirements and prudent products/completed-operations protection remain separate decision gates.
+- **Automation capacity:** the supported task lookup returned no visible automation records in this run, so enabled-slot capacity could not be independently enumerated. No task was paused, restored, created or swapped; all schedules were left unchanged and no persistent self-management claim is made.
+
+### Launch blockers
+
+1. Written FDACS classification for the exact Florida online supplier-sourced/roasted, Rising Son-branded, supplier-packaged/stored/direct-shipped, no-home-handling model, including precise permit, fee, renewal and inspection/location terms if applicable.
+2. Supported access to the hosted `hello@therisingsoncoffee.com` Inbox/Sent and received-header proof before duplicate supplier, regulator or insurance outreach.
+3. One verified primary and two independent contingencies with supplier-issued Original/Decaf economics and legal-role/facility, applicable licence/FDA, food-safety/allergen, lot-traceability, recall, COI/additional-insured, indemnity, final-label/recall allocation and remedies evidence.
+4. Insurer-issued comparable indications and the owner's insurance decision, followed by final economics, payment testing and explicit commercial-launch authorization.
+
+### Owner decisions
+
+- **None newly required today.** Keep checkout disabled.
+- Later, after evidence is complete: select supplier/products, choose insurance scope, approve final price and Founding offer, and explicitly authorize commercial launch.
+
+### Next three priorities
+
+1. Restore supported hosted-mailbox visibility; reconcile supplier, FDACS, insurance and delivery-failure threads and prove the delivered `From: hello@therisingsoncoffee.com` identity.
+2. Obtain and archive FDACS's written classification, including exact permit, fee and renewal term if applicable.
+3. Convert the strongest supplier screens into one verified primary and two independent contingencies, then complete quote-level economics, final-label review and insurer-issued comparisons while checkout remains locked.
+
+### Owner decision log
+
+- No spend, signature, entity formation, permit application, supplier selection, insurance binding, payment activation, checkout change, DNS change or commercial promise occurred.
+- Preserve the launch gate: no paid order until supplier economics, compliant label, regulatory classification, insurance decision and explicit owner authorization are complete.
