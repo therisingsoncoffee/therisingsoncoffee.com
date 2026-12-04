@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-12-02 (America/New_York)_
+_Last updated: 2026-12-04 (America/New_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -458,3 +458,20 @@ First-party sources reviewed 2026-12-02:
 - Verified contingencies: **0**
 - Reason: none has complete written commercial terms, approved paired Original/Decaf samples, direct-fulfillment evidence, food-safety/traceability/recall documents, current products COI, label-responsibility allocation and binding remedies.
 
+## Supplier run update — 2026-12-04
+
+### Mailbox and duplicate control
+- Connected Gmail still authenticates as `therisingsoncoffee@gmail.com` and lists `Hello@therisingsoncoffee.com` as an accepted send-as alias. Old Sent metadata displays the alias, but this is not independent received-header proof and does not override the known Gmail identity-substitution risk. Gmail remained read-only; no outreach was sent.
+- Searches after 2026-12-03 found no supplier, roaster, quote, COI, insurance, recall, traceability or FDACS message. Targeted history contains only the known 2026-09-23 CoffeeAM and Temecula outbound messages and no inbound reply in connected Gmail.
+- The separately hosted `hello@therisingsoncoffee.com` Inbox/Sent folders remain inaccessible. Existing hosted replies and any delivery-failure notice therefore cannot be reconciled, so the duplicate-review and delivered-From gates still block new outreach.
+
+### New research screen: Dose Coffee
+- Dose Coffee's official site supports sourced green coffee, custom roast-profile development, sample roasting/cupping and private-label packaging. Its current lineup includes a Colombia El Vergel Estate sugarcane-process Decaf with brown sugar, citrus and chocolate notes.
+- Public evidence does not establish Rising Son's required supplier-stored, blind individual DTC fulfillment model. Numeric MOQ, complete unit/setup/packaging/pick-pack/shipping economics, nationwide shipping matrix, SLAs, subscription/integration support, payment terms and binding remedies are all UNKNOWN.
+- Legal manufacturer/packer/distributor roles, facility and applicable food-licence/FDA status, food-safety/allergen controls, traceability, recall process/contact, audit evidence, products/completed-operations COI, additional-insured capability, indemnity and label/recall responsibility remain unverified.
+- Dose Coffee is recorded as a research-stage screen only and is not promoted into the held outreach queue. Berk's Beans, Ross Street Roasting and Raptis Coffee remain the ranked qualification queue after hosted-mail review. Verified primary: **0**. Verified contingencies: **0**.
+
+First-party sources reviewed 2026-12-04:
+- https://www.doseroast.com/
+- https://www.doseroast.com/learn/white-label-private-label-coffee-launch-your-own-brand
+- https://www.doseroast.com/learn/decaf-101-why-it-belongs-in-your-coffee-program
