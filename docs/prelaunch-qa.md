@@ -3,9 +3,9 @@
 ## Domain / deployment
 - [x] apex serves the GitHub Pages site over HTTP (verified 2026-09-20)
 - [x] www redirects to apex over HTTP (verified 2026-09-20)
-- [ ] HTTPS certificate valid
-- [ ] HTTP redirects to HTTPS
-- [ ] no mixed-content warnings
+- [x] HTTPS certificate valid (live apex and Founding 40 verified 2026-12-04)
+- [x] HTTP redirects to HTTPS (apex and www verified 2026-12-04)
+- [x] no insecure HTTP assets referenced by the live homepage DOM (verified 2026-12-04)
 - [x] custom 404 page returns HTTP 404 and renders (verified 2026-09-20)
 
 ## Navigation / content
