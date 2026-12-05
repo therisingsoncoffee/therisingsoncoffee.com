@@ -1530,3 +1530,40 @@ Official sources reviewed 2026-11-29:
 
 - No spend, signature, entity formation, permit application, supplier selection, insurance binding, payment activation, checkout change, DNS change or commercial promise occurred.
 - Preserve the launch gate: no paid order until supplier economics, compliant label, regulatory classification, insurance decision and explicit owner authorization are complete.
+
+## Command center — 2026-12-05
+
+### Verified facts and changes
+
+- **Live site:** direct browser verification confirmed the HTTPS apex homepage and `/founding40/` render successfully. HTTP apex and HTTPS `www` both redirect to `https://therisingsoncoffee.com/`.
+- **Indexing controls:** the live Home canonical is `https://therisingsoncoffee.com/`; the Founding 40 canonical is `https://therisingsoncoffee.com/founding40/`. Live `robots.txt` allows crawling, disallows `/thanks.html` and names the apex sitemap. Live `sitemap.xml` lists Home, Founding 40, Story, Privacy and Terms.
+- **Checkout gate:** the live homepage still shows a disabled **Checkout Locked** control and “No orders or payments are being accepted.” Repository `checkout-config.js` remains `enabled: false` with an empty payment link. No payment, checkout or public-offer setting changed.
+- **Pages/DNS preservation:** repository `CNAME` remains `therisingsoncoffee.com`; live redirects and certificate-backed HTTPS remain consistent with the configured Pages custom domain. Raw A/MX/TXT/DKIM/DMARC records were not independently re-queried in this run, so the 2026-11-30 verified DNS set remains the last DNS authority. No DNS, MX, SPF, DKIM or DMARC record was edited.
+- **Supplier coordination:** primary = 0; contingency 1 = 0; contingency 2 = 0. Berk’s remains the strongest incomplete screen; Ross Street and Raptis remain held qualification candidates. Dose Coffee was added only as a research-stage public-capability screen and was not promoted. No supplier-issued complete Original/Decaf quote, paired sample approval or complete evidence packet exists.
+- **Economics/compliance coordination:** no quote-level delivered COGS, final margin, bag-size decision, subscription case, Founding 40 tumbler cost or cash-to-open result is verified. No written FDACS classification or exact applicable permit/fee/renewal exists. No insurer-issued Rising Son indication is archived.
+- **Insurance legal split:** no reviewed controlling Florida or federal authority establishes a universal general- or product-liability purchase mandate for this exact model. Supplier/platform contractual requirements and prudent products/completed-operations protection remain separate decision gates; this is not legal clearance.
+- **Mailbox blocker:** supported hosted `hello@therisingsoncoffee.com` Inbox/Sent access and received-header proof remain unavailable. Connected Gmail showed no new relevant supplier, regulator, insurance or named-candidate message; Gmail send-as remains unsafe for outreach because it can substitute the Gmail identity.
+- **Automation capacity:** the supported automation lookup returned no visible task records in this run, including for the known task IDs. No task was paused, restored, created or swapped; schedules were preserved and no persistent self-management claim is made.
+
+### Launch blockers
+
+1. Written FDACS classification for the exact Florida online supplier-sourced/roasted, Rising Son-branded, supplier-packaged/stored/direct-shipped, no-home-handling model, including whether a permit applies and the precise permit, fee, renewal and inspection/location terms if so.
+2. Supported hosted-mailbox visibility and received-header proof, followed by Inbox/Sent reconciliation before any nonduplicate supplier, FDACS or insurer follow-up.
+3. One verified primary and two independent contingencies with supplier-issued Original/Decaf economics plus legal-role/facility, applicable licence/FDA, food-safety/allergen, lot-traceability, recall, COI/additional-insured, indemnity, final-label/recall allocation and remedy evidence.
+4. Comparable insurer-issued indications and the owner’s insurance decision, followed by final delivered economics and explicit commercial-launch authorization.
+
+### Owner decisions
+
+- **None newly required today.** Keep checkout disabled.
+- Later, after evidence is complete: select supplier/products, decide insurance scope, approve final pricing and Founding 40 offer, and explicitly authorize commercial launch.
+
+### Next three priorities
+
+1. Restore supported hosted-mailbox access, prove delivered `From: hello@therisingsoncoffee.com`, and reconcile supplier, FDACS, insurance and delivery-failure threads before outreach.
+2. Obtain FDACS’s written model classification and one complete supplier quote/evidence packet while continuing qualification until two viable backups are independently documented.
+3. Use verified supplier/regulatory facts to obtain comparable insurer indications and finish delivered COGS, margin, bag-size, Founding 40 tumbler and cash-to-open scenarios before any price or insurance decision.
+
+### Owner decision log
+
+- No spend, signature, entity formation, permit application, supplier selection, sample order, insurance binding, payment activation, checkout change, DNS change or commercial promise occurred.
+- Preserve the launch gate: no paid order until supplier economics, compliant final label, written regulatory classification, insurance decision and explicit owner authorization are complete.
