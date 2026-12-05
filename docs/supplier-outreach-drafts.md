@@ -1942,3 +1942,33 @@ Rising Son Coffee
 hello@therisingsoncoffee.com  
 https://therisingsoncoffee.com
 
+## Kaveh Coffee Co. — HOLD FOR VERIFIED HOSTED MAILBOX
+
+**To:** sales@kaveh.coffee  
+**Subject:** Rising Son Coffee — private-label Original/Decaf and blind DTC qualification
+
+Hello,
+
+Rising Son Coffee is evaluating roasting and fulfillment partners for a prelaunch Florida e-commerce coffee brand. Our Founding 40 program is a free reservation and product-feedback effort only: it precedes a complete verified offer and any qualifying purchase, and we are not promising order volume.
+
+Our required operating model is supplier-direct. The supplier must source and roast the coffee; package it in compliant Rising Son-branded packaging; warehouse it; maintain batch/lot traceability; and blind-ship individual orders directly to customers. Rising Son will not roast, package, store or ship coffee from a home facility.
+
+Your public wholesale page describes private-label roast development, nationwide shipping, whole-bean/ground formats and a current Decaf Colombia Dark roast. Please confirm whether you can support the complete model above and provide:
+
+1. Recommended Original option with rich/bright aroma, low perceived acidity and bitterness, earthy tones, strong smooth full flavor and a clean aftertaste; plus the closest Decaf, its decaffeination process, full tasting notes, year-round availability, whole-bean and grind options, retail bag sizes and paired sample terms. Please do not ship or charge a sample without separate approval.
+2. Complete current economics: coffee/product unit price, bag, valve, label, packaging, artwork/proof/setup, compliance review, storage, pick/pack, inserts/kitting, shipping by zone/service/weight, integration, subscription or recurring charges, surcharges, taxes and every MOQ.
+3. Binding normal and peak lead times, order cutoffs, capacity, subscriptions/recurring-order support, integrations or manual ordering, payment terms, cancellations, stockout/substitution rules and remedies for lost, damaged, wrong, stale, roast/grind-defective, mislabeled or late orders.
+4. Written confirmation of blind direct-to-customer fulfillment and what appears on the shipping label, return address, packing slip, tracking notification and customer statement.
+5. The exact legal manufacturer/roaster, packer, warehouse/fulfillment provider, distributor and contracting/invoicing entity; each facility's legal name and address; and applicable food licences and FDA food-facility registration status.
+6. Food-safety plan or summary, sanitation and allergen controls, lot/roast-date-to-customer traceability, recall/withdrawal procedure and contacts, latest mock-recall result, and any third-party audits/certifications with current documents, scope and expiration. Please identify optional certifications separately from mandatory controls.
+7. Products/completed-operations COI with limits and expiration, ability and cost to name Rising Son as additional insured, indemnity terms, and allocation of label compliance, product claims, defects, recall notification/expense and customer remedies.
+8. Your label-review process and a representative final label proof showing all elements Kaveh supplies, verifies or requires.
+9. If flavored products are proposed, complete ingredients/sub-ingredients, flavor carriers, processing aids, allergen statements and shared-equipment/cross-contact controls.
+
+We are qualifying suppliers only. We are not authorizing setup fees, samples, purchases, contracts, product selection or volume commitments.
+
+Thank you,  
+Rising Son Coffee  
+hello@therisingsoncoffee.com  
+https://therisingsoncoffee.com
+
