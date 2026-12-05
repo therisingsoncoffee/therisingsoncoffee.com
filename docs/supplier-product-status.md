@@ -475,3 +475,25 @@ First-party sources reviewed 2026-12-04:
 - https://www.doseroast.com/
 - https://www.doseroast.com/learn/white-label-private-label-coffee-launch-your-own-brand
 - https://www.doseroast.com/learn/decaf-101-why-it-belongs-in-your-coffee-program
+
+## Supplier run update — 2026-12-05
+
+### Mailbox and duplicate control
+- Connected Gmail review after 2026-12-03 found no supplier, roaster, quote, COI, recall, traceability or FDACS message.
+- The connected account remains `therisingsoncoffee@gmail.com`; it is not an acceptable sending path because prior delivery substituted the Gmail identity.
+- The separately hosted `hello@therisingsoncoffee.com` Inbox/Sent folders remain inaccessible. Existing replies, bounces and prior hosted sends cannot be reconciled, so delivered-From verification and duplicate control still block all outreach. No message, form, sample request, account, payment or agreement was submitted.
+
+### New research screen: Kaveh Coffee Co.
+- Official pages identify Kaveh LLC at 5529 Troost Ave, Kansas City, Missouri and state that Kaveh roasts on a Loring S7, offers private-label roast-profile development, ships nationwide and offers wholesale coffee in 1 kg and 5 lb whole-bean or ground formats.
+- The current house lineup includes Mexico and Colombia dark roasts plus Decaf Colombia Dark roast. Exact Rising Son Original fit, private-label Decaf availability, decaffeination method, paired retail samples and 8/10/12/16 oz consumer packaging remain unverified.
+- Public evidence does **not** establish the required supplier-stored, blind individual direct-to-customer model. Retail shipping and replacement terms do not substitute for a private-label quote, pick/pack matrix, branded parcel presentation, integration, subscription support, normal/peak SLA or binding remedies.
+- Legal manufacturer/packer/distributor roles, applicable food licences/FDA status, food-safety and allergen controls, lot-to-customer traceability, recall process/contact, audits/certifications, products/completed-operations COI, additional-insured capability, indemnity and label/recall responsibility remain unverified.
+- Kaveh is research-stage only and does not displace the held queue: Berk's Beans first, Ross Street Roasting second, Raptis Coffee third. Verified primary: **0**. Verified contingencies: **0**.
+
+First-party sources reviewed 2026-12-05:
+- https://www.kaveh.coffee/pages/wholesale/
+- https://www.kaveh.coffee/policies/shipping-policy
+- https://www.kaveh.coffee/policies/refund-policy/
+- https://www.kaveh.coffee/policies/contact-information
+- https://www.kaveh.coffee/pages/careers
+
