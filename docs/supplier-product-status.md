@@ -496,4 +496,25 @@ First-party sources reviewed 2026-12-05:
 - https://www.kaveh.coffee/policies/refund-policy/
 - https://www.kaveh.coffee/policies/contact-information
 - https://www.kaveh.coffee/pages/careers
+## Supplier run update — 2026-12-06
+
+### Mailbox and duplicate control
+- The only connected mail account still authenticates as `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` mailbox. Because Gmail is known to substitute the Gmail identity, it was not used to send.
+- A connected-Gmail search after 2026-12-04 found no supplier, roaster, quote, sample, COI, recall, traceability or FDACS message. This does not review the hosted Inbox/Sent folders.
+- Hosted `hello@therisingsoncoffee.com` Inbox/Sent access remains unavailable, so delivered-From identity and duplicate-thread review cannot be completed. No email, form, sample request, account, payment or agreement was submitted.
+
+### New research screen: Reading Coffee Company
+- Official pages support private-label roasting, tailored blends/flavors, custom packaging/labeling, warehousing, inventory management, packaging and shipping from the company's Birdsboro, Pennsylvania roastery.
+- French Roast is only a preliminary Original screen: it is publicly described as dark, rich, full-bodied and without the acidity. Public Decaf offerings exist and the Decaf collection says Swiss Water Processed, but an exact private-label Original/Decaf pair and Decaf process documents are unverified.
+- The public phrase “fulfillment” does not prove stored, blind individual direct-to-customer parcels. Parcel identity, consumer bag sizes, MOQ, complete economics, shipping matrix, integrations, subscriptions, SLAs and binding remedies remain UNKNOWN.
+- Legal manufacturing/packing/distribution roles, applicable food licences/FDA status, food-safety/allergen controls, lot-to-customer traceability, recall procedure/contact, audits/certifications, products/completed-operations COI, additional-insured capability, indemnity and label/recall allocation remain unverified.
+- Reading Coffee Company is research-stage only and is not promoted into the held qualification queue. Berk's Beans remains first, Ross Street Roasting second and Raptis Coffee third after hosted-mail review. Verified primary: **0**. Verified contingencies: **0**.
+
+First-party sources reviewed 2026-12-06:
+- https://www.readingcoffee.com/pages/private-label
+- https://www.readingcoffee.com/pages/wholesale
+- https://www.readingcoffee.com/products/french-roast
+- https://www.readingcoffee.com/collections/decaf-coffee
+- https://www.readingcoffee.com/pages/contact
+- https://www.readingcoffee.com/pages/about
 
