@@ -1971,4 +1971,33 @@ Thank you,
 Rising Son Coffee  
 hello@therisingsoncoffee.com  
 https://therisingsoncoffee.com
+## Reading Coffee Company — RESEARCH DRAFT; DO NOT SEND UNTIL HOSTED MAILBOX AND BLIND-DTC GATES CLEAR
+
+**To:** Confirm from the official site before any send  
+**Subject:** Rising Son Coffee — private-label Original/Decaf and blind DTC qualification
+
+Hello,
+
+Rising Son Coffee is evaluating roasting and fulfillment partners for a prelaunch Florida e-commerce coffee brand. Our Founding 40 program is a free reservation and product-feedback effort only: it precedes a complete verified offer and any qualifying purchase, and we are not promising order volume.
+
+Our required operating model is supplier-direct. The supplier must source and roast the coffee; package it in compliant Rising Son-branded packaging; warehouse it; maintain batch/lot traceability; and blind-ship individual orders directly to customers. Rising Son will not roast, package, store or ship coffee from a home facility.
+
+Your public private-label page describes custom blends, custom packaging and labeling, warehousing, inventory management, packaging and shipping. Before we consider samples or commercial terms, please confirm whether this includes stored, blind, individual direct-to-customer fulfillment and provide:
+
+1. A recommended Original with rich/bright aroma, low perceived acidity and bitterness, earthy tones, strong smooth full flavor and a clean aftertaste; plus the closest Decaf, its decaffeination process, complete tasting notes, year-round availability, whole-bean and grind options, consumer bag sizes and paired sample terms. Please do not ship or charge a sample without separate approval.
+2. Complete current economics: product/unit, grinding, bag/valve, label, packaging, artwork/proof/setup/changeover, compliance review, storage, pick/pack, inserts/kitting, shipping by zone/service/weight, integrations, subscriptions, surcharges, taxes, recurring charges and every MOQ.
+3. Binding normal and peak lead times, order cutoffs, capacity, subscriptions/recurring-order support, integrations or manual ordering, payment terms, cancellations, stockout/substitution rules and remedies for lost, damaged, wrong, stale, roast/grind-defective, mislabeled, recalled or late orders.
+4. Written confirmation of blind direct-to-customer fulfillment and what appears on the shipping label, return address, exterior, packing slip, tracking notification and customer statement.
+5. The exact legal manufacturer/roaster, packer, warehouse/fulfillment provider, distributor, shipper and contracting/invoicing entity; each facility's legal name and address; and applicable food licences and FDA food-facility registration status or exemption.
+6. Food-safety plan or summary, sanitation controls, allergen/cross-contact controls, lot/roast-date-to-customer traceability, recall/withdrawal procedure and contacts, latest mock-recall result, and current third-party audits/certifications with documents, scope and expiration. Please identify optional certifications separately from mandatory controls.
+7. Current products/completed-operations COI with limits, territory, exclusions and expiration; ability and cost to name Rising Son as additional insured; indemnity terms; and allocation of label compliance, product claims, defects, carrier loss, recall notice/expense and customer remedies.
+8. Your label-review process and a representative final label proof showing all elements Reading Coffee Company supplies, verifies or requires.
+9. If flavored products are proposed, complete ingredients/sub-ingredients, flavor carriers, processing aids, allergen statements and shared-equipment/cross-contact controls.
+
+We are qualifying suppliers only. We are not authorizing setup fees, samples, purchases, contracts, product selection or volume commitments.
+
+Thank you,  
+Rising Son Coffee  
+hello@therisingsoncoffee.com  
+https://therisingsoncoffee.com
 
