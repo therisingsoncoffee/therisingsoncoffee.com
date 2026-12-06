@@ -1535,3 +1535,33 @@ No supplier is elevated to primary or verified backup. The strongest existing sc
 4. **Temecula** — potentially strong in-house supplier with a known hosted-mail reply that must be read before ranking or follow-up.
 
 Official sources reviewed 2026-11-19: https://emberorigincoffee.com/blogs/news/white-label-vs-private-label-vs-wholesale-coffee ; https://emberorigincoffee.com/blogs/news/start-a-coffee-roasting-business-without-a-roaster ; https://emberorigincoffee.com/blogs/news/coffee-packaging-and-labeling-101 ; https://emberorigincoffee.com/policies/legal-notice ; https://fourthwall.com/design-and-sell/custom-coffee ; https://fourthwall.com/products/custom-coffee-blend ; https://fourthwall.com/pricing ; https://fourthwall.com/faq .
+## Reading Coffee Company — private-label fulfillment screen (2026-12-06)
+
+**Publicly verified**
+
+- Reading Coffee Company's private-label page states that its roasters select beans and create tailored blends, while its program provides custom packaging/labeling plus warehousing, inventory management, packaging and shipping.
+- Its wholesale page lists whole-bean, ground and single-serve retail formats. The company identifies its roastery/corporate location as 316 W Main St, Birdsboro, Pennsylvania 19508.
+- French Roast is a preliminary sensory screen because the product page describes it as dark, rich, full-bodied and without the acidity, with whole-bean and multiple grind choices. It is not a selected Original and its exact rich/bright aroma, earthy tone, bitterness and clean-aftertaste fit are unverified.
+- Decaf French Roast and other Decaf products are public. The Decaf collection says the coffees are Swiss Water Processed, but the exact private-label Decaf, process documentation and similarity to a selected Original are not established.
+
+**Mandatory qualification gaps**
+
+- Confirm that “fulfillment” includes supplier-stored, blind individual direct-to-customer parcels rather than bulk shipments; identify shipping-label, return-address, packing-slip, tracking-notification and customer-statement presentation.
+- Identify the exact Original and closest Decaf, Decaf process, year-round continuity, whole-bean/ground choices, consumer bag sizes, paired sample contents/terms, roast/best-by coding and substitution policy. No sample is authorized.
+- Provide complete unit, grind, bag/valve, label, artwork/proof/setup, compliance-review, storage, pick/pack, insert, integration, subscription, shipping-zone/service/surcharge, tax and recurring costs; every MOQ; payment terms; quote validity; and price-change notice.
+- Provide normal/peak lead times, order cutoffs, capacity, stockout/substitution rules, cancellations and binding remedies for lost, damaged, wrong, stale, roast/grind-defective, mislabeled, delayed and recalled orders.
+- Identify the legal manufacturer/roaster, packer, warehouse, distributor, shipper and contracting/invoicing entity; every facility name/address; and applicable food licences and FDA food-facility registration status or exemption.
+- Supply food-safety/preventive-controls and sanitation summaries, allergen/cross-contact controls, supplier approval, finished-product release, lot-to-customer traceability, recall/withdrawal procedure and contacts, latest mock-recall result, and current audit/certification documents with scope and expiration. Optional certifications must be distinguished from mandatory controls.
+- Supply a current products/completed-operations COI with limits, territory, exclusions and expiration; additional-insured capability/cost; indemnity; final-label review/allocation; and written allocation of product, carrier, recall, notice, replacement/refund and recall-expense responsibilities.
+- If flavored products are proposed, disclose complete ingredients/sub-ingredients, flavor carriers, processing aids, allergen statements and shared-equipment/cross-contact controls.
+
+**Assessment:** research-stage only. The public roast + custom-package + warehouse/inventory + shipping model is unusually aligned, but blind per-order DTC, complete economics and the mandatory compliance/insurance evidence remain unproved. Reading Coffee Company is not a verified primary or contingency and should not displace Berk's Beans, Ross Street Roasting or Raptis Coffee in the hosted-mail qualification queue.
+
+First-party sources reviewed 2026-12-06:
+- https://www.readingcoffee.com/pages/private-label
+- https://www.readingcoffee.com/pages/wholesale
+- https://www.readingcoffee.com/products/french-roast
+- https://www.readingcoffee.com/collections/decaf-coffee
+- https://www.readingcoffee.com/pages/contact
+- https://www.readingcoffee.com/pages/about
+
