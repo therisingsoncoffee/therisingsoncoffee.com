@@ -525,6 +525,7 @@ First-party sources reviewed 2026-12-06:
 ### Mailbox and duplicate control
 - Connected Gmail review for the previous 30 days found no supplier, roaster, private-label, quote, sample, COI, recall or traceability message.
 - A targeted search found no prior message to or from `info@blackinkcoffee.com`.
+- Full-history connected-Gmail searches also found no Berk's Beans, Ross Street Roasting or Raptis Coffee message. This narrows the connected account only; hosted mailbox review is still mandatory before outreach.
 - The connected account remains `therisingsoncoffee@gmail.com`. The separately hosted `hello@therisingsoncoffee.com` Inbox/Sent folders and received headers are inaccessible, so duplicate reconciliation and delivered-From verification remain incomplete. Gmail was not used to send. No form, account, sample, payment, agreement or volume commitment was submitted.
 
 ### New research screen: Black Ink Coffee Company
