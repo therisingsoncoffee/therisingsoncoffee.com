@@ -1604,3 +1604,36 @@ Official sources reviewed 2026-11-29:
 - No spend, signature, entity formation, permit application, supplier selection, sample order, insurance binding, payment activation, checkout change, DNS change, outreach or commercial promise occurred.
 - Preserve the launch gate: no paid order until supplier economics, compliant final label, written regulatory classification, insurance decision and explicit owner authorization are complete.
 
+
+
+## 2026-12-07 — Supervising launch-operations check
+
+### Verified facts and changes
+
+- **Public site:** Live browser verification passed for HTTPS apex, HTTP-to-HTTPS apex redirect, HTTPS `www` redirect to apex, `/founding40/`, `/robots.txt`, and `/sitemap.xml`.
+- **Canonical and index controls:** Home canonical is `https://therisingsoncoffee.com/`; Founding 40 canonical is `https://therisingsoncoffee.com/founding40/`. Live robots permits crawling and excludes `/thanks.html`; live sitemap lists the five expected apex URLs.
+- **Commerce lock:** Live `#checkoutButton` remains disabled and the page states, “No orders or payments are being accepted.” Repository `checkout-config.js` remains disabled with no payment link.
+- **Hosting/configuration:** Repository reports GitHub Pages enabled; `CNAME` remains `therisingsoncoffee.com`. No hosting, DNS, payment, form, or commerce settings were changed.
+- **Mail DNS:** No DNS mutation was attempted. A raw resolver was unavailable in this execution environment, so MX/SPF/DKIM/DMARC are **not newly reverified today**; the last verified values recorded below remain the working baseline and must be preserved before any future DNS edit.
+- **FDACS:** Connected mail contains the September 23 written-classification request sent from the displayed `hello@` identity, but no agency classification response was found. Public FDACS guidance covers retail and wholesale/manufactured food establishments but does not decide this exact no-home-handling, supplier-direct model. Permit class, applicability, exact fee, renewal, and inspection/location treatment remain unknown and unbudgeted.
+- **Insurance:** No insurer-issued Rising Son indication is archived. No reviewed controlling Florida or federal authority establishes a universal GL/products-liability purchase mandate for this exact model. This is not legal clearance: statutory requirements, supplier/platform contract demands, and prudent products/completed-operations/recall/cyber protection remain separate decisions.
+- **Supplier coordination:** Verified primary = 0 and contingencies = 0. Held qualification queue is Berk’s Beans → Ross Street Roasting → Raptis Coffee. No supplier-issued complete Original/Decaf quote, approved paired samples, blind-DTC proof, food-safety/traceability/recall package, COI, or final-label evidence is complete.
+- **Finance coordination:** Delivered COGS, gross/contribution margin, bag-size choice, break-even, cash-to-open, subscription case, CAC/retention, Founding 40 tumbler economics, and final price remain unknown because complete supplier, shipping, payment-processing, promotion, and insurance inputs are absent.
+- **Mailbox blocker:** The connected account authenticates as `therisingsoncoffee@gmail.com`; hosted `hello@` Inbox/Sent remains inaccessible and prior alias sending is not received-header proof. No new supplier or regulator outreach was sent.
+- **Automation capacity:** The supported automation inventory returned no visible tasks to this run. No task was paused, resumed, or swapped; persistent capacity management is not claimed.
+
+### Launch gate
+
+**NOT READY FOR PAID ORDERS.** Checkout stays disabled until the owner authorizes commercial launch after (1) one viable primary and two viable contingencies with verified economics, (2) compliant final label and supplier evidence, (3) written FDACS classification and any required permit budget, and (4) an explicit insurance decision.
+
+### Exact blockers / owner decisions
+
+1. Restore supported hosted-mailbox access and complete a received-header self-test proving delivery from `hello@therisingsoncoffee.com`; then reconcile Inbox, Sent, bounces, and attachments before any nonduplicate send.
+2. Owner decision remains deferred on supplier selection, samples, price, insurance purchase/limits, contracts, payments, and checkout activation until verified evidence is complete.
+3. No permit amount belongs in the budget until FDACS issues a written classification for the exact operating model.
+
+### Next three priorities
+
+1. **Regulatory:** Obtain and archive FDACS’s written exact-model classification, including permit applicability, permit class, precise fee, renewal period, and inspection/location treatment.
+2. **Supplier:** Recover hosted-mail evidence, reconcile existing threads, and qualify the held three-supplier queue against complete Original/Decaf economics plus food-safety, traceability, recall, COI, and final-label requirements.
+3. **Finance/risk:** Build comparable insurer-issued indications and complete the unit-economics model only after supplier/shipping/processor/Founding-40 inputs are verified; keep legal, contractual, and prudent insurance buckets distinct.
