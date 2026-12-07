@@ -518,3 +518,28 @@ First-party sources reviewed 2026-12-06:
 - https://www.readingcoffee.com/pages/contact
 - https://www.readingcoffee.com/pages/about
 
+
+
+## Supplier run update — 2026-12-07
+
+### Mailbox and duplicate control
+- Connected Gmail review for the previous 30 days found no supplier, roaster, private-label, quote, sample, COI, recall or traceability message.
+- A targeted search found no prior message to or from `info@blackinkcoffee.com`.
+- The connected account remains `therisingsoncoffee@gmail.com`. The separately hosted `hello@therisingsoncoffee.com` Inbox/Sent folders and received headers are inaccessible, so duplicate reconciliation and delivered-From verification remain incomplete. Gmail was not used to send. No form, account, sample, payment, agreement or volume commitment was submitted.
+
+### New research screen: Black Ink Coffee Company
+- Official pages state that Black Ink roasts, packages, holds agreed inventory and ships individual consumer orders from 5 Sawmill Drive #4, Jaffrey, New Hampshire 03452. The standard model uses Black Ink coffee in customer-supplied, pre-labeled, ready-to-fill bags.
+- Published standard DTC economics are unusually concrete but not a Rising Son quote: 25-bag monthly minimum; first 100 12 oz bags at $11.50 each; $150 onboarding; one-year commitment; outbound postage at actual cost through the client's Pirate Ship account; additional label application, custom boxes, inserts and handling quoted separately. The minimum is billed even if fewer bags sell and unused quantities do not roll over.
+- MAVERICK is a plausible Decaf screen: medium-dark, very low perceived acidity, creamy/dark-chocolate/smooth profile, Swiss Water Process, whole bean or drip-ground, 12 oz or 5 lb. Exact private-label availability and similarity to a selected Original require written confirmation.
+- No exact Original pairing, whole-bean/ground surcharge, bag/label cost, complete 1/2/3-bag postage matrix, blind exterior/return identity, integration details, payment terms, normal/peak SLA, or binding replacement/recall remedies are established for Rising Son.
+- Mandatory evidence remains missing: legal manufacturer/packer/warehouse/distributor roles and contracting entity; applicable food licences and FDA facility-registration status or exemption; food-safety/preventive-controls and sanitation summaries; allergen/cross-contact controls; supplier approval and product release; lot-to-customer traceability; recall/withdrawal procedure, contacts and latest mock-recall result; current products/completed-operations COI, additional-insured and indemnity terms; and final-label review/responsibility allocation.
+- Optional third-party audits or certifications must be supplied with scope and expiration if claimed; they do not replace the mandatory controls above.
+- Black Ink is research-stage only. Its annual commitment and non-rollover 25-bag monthly charge conflict with the low-risk launch preference unless a quote materially improves those terms. It does not displace the held qualification queue: Berk's Beans → Ross Street Roasting → Raptis Coffee. Verified primary: **0**. Verified contingencies: **0**.
+
+First-party sources reviewed 2026-12-07:
+- https://blackinkcoffee.com/pages/coffee-dropshipping
+- https://blackinkcoffee.com/pages/private-label-coffee
+- https://blackinkcoffee.com/products/best-decaf-coffee
+- https://blackinkcoffee.com/pages/contact
+- https://blackinkcoffee.com/pages/return-policy
+- https://blackinkcoffee.com/policies/shipping-policy
