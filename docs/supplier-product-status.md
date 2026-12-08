@@ -563,7 +563,7 @@ First-party sources reviewed 2026-12-07:
 - Cerca is a **research-stage screen only**, not a viable primary or contingency. It does not displace the held qualification queue pending hosted-mail review: Berk's Beans → Ross Street Roasting → Raptis Coffee.
 
 ### Prepared but unsent
-- A comprehensive qualification draft was saved at `docs/supplier-outreach-drafts/cerca-coffee-2026-12-08.md`.
+- A comprehensive qualification draft was saved at `docs/cerca-supplier-qualification-draft-2026-12-08.md`.
 - The draft separates mandatory operating/compliance evidence from optional third-party certifications, requests Original/Decaf recommendations and samples, and covers complete economics, blind fulfillment, legal roles, facility/licensing/FDA status, food safety, allergens, traceability, recall, COI/additional insured, indemnity, label responsibility and flavored-coffee ingredient/allergen documentation.
 - It must remain unsent until the hosted mailbox is accessible, its Inbox/Sent/bounces are reconciled, and a received-header self-test proves exactly `From: hello@therisingsoncoffee.com`.
 
