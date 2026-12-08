@@ -1637,3 +1637,59 @@ Official sources reviewed 2026-11-29:
 1. **Regulatory:** Obtain and archive FDACS’s written exact-model classification, including permit applicability, permit class, precise fee, renewal period, and inspection/location treatment.
 2. **Supplier:** Recover hosted-mail evidence, reconcile existing threads, and qualify the held three-supplier queue against complete Original/Decaf economics plus food-safety, traceability, recall, COI, and final-label requirements.
 3. **Finance/risk:** Build comparable insurer-issued indications and complete the unit-economics model only after supplier/shipping/processor/Founding-40 inputs are verified; keep legal, contractual, and prudent insurance buckets distinct.
+
+
+## 2026-12-08 supervising launch-operations check
+
+### Compact command center
+
+**Launch state:** NOT READY FOR PAID ORDERS. Checkout remains disabled. No launch gate cleared in this run.
+
+#### Verified facts
+
+- **Public site:** Live browser checks on 2026-12-08 confirmed that `http://therisingsoncoffee.com/` and `https://www.therisingsoncoffee.com/` redirect to `https://therisingsoncoffee.com/`. The apex and Founding 40 pages load over HTTPS with the expected canonicals.
+- **Founding 40:** The live site still describes the reservation as free, nonbinding and without payment. A reservation does not activate one of the forty customer positions; the verified offer precedes any qualifying purchase.
+- **Checkout:** The live page visibly says ordering is closed and “No orders or payments are being accepted.” Repository `checkout-config.js` remains `enabled: false` with no payment link.
+- **Discovery files:** `robots.txt` allows the public site, disallows `/thanks.html`, and points to the HTTPS sitemap. `sitemap.xml` lists the apex, Founding 40, Story, Privacy and Terms URLs.
+- **Pages/DNS route:** Repository `CNAME` is `therisingsoncoffee.com`. Public DNS returned the four GitHub Pages A records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `www` CNAME `therisingsoncoffee.github.io`.
+- **Mail DNS preserved:** MX remains Porkbun forwarding (`10 fwd1.porkbun.com`, `20 fwd2.porkbun.com`); SPF remains `v=spf1 include:_spf.porkbun.com ~all`; the `default._domainkey` DKIM TXT record is present; DMARC remains `p=quarantine`. No DNS edits were made.
+- **Supplier readiness:** Viable primary: **0**. Viable contingency 1: **0**. Viable contingency 2: **0**. Held qualification queue remains Berk’s Beans → Ross Street Roasting → Raptis Coffee. No supplier-issued complete Original/Decaf quote, approved paired samples, blind-DTC proof, food-safety/traceability/recall packet, current COI or final-label approval is archived.
+- **Research-only screen:** Black Ink’s public program information is not a Rising Son quote and is excluded from economics. Its published 25-bag monthly minimum, first-100 12-ounce price, onboarding charge, one-year commitment, non-rollover billing and actual-postage model require direct verification and presently conflict with a low-risk launch.
+- **Economics:** Delivered COGS, margins, bag-size choice, break-even, cash-to-open, subscription case, CAC/retention, Founding 40 tumbler economics and final price remain unknown because there is no complete supplier or insurer quote.
+- **FDACS:** The September 23 written-classification request is recorded, but no agency response is found. The exact Florida e-commerce/private-label model—supplier sourced/roasted, Rising Son branded, supplier packed/stored/direct-shipped, no home handling—remains unclassified. No permit amount is budgeted.
+- **Insurance law review:** Florida Statutes §500.12 requires a permit for a person or business that operates a food establishment, subject to listed exceptions, but it does not itself resolve whether this no-premises drop-ship model is the permitted operator. FDACS’s public retail guidance describes direct-to-consumer food establishments and onsite inspection requirements; a written model-specific classification is still required. The U.S. SBA identifies employee-related insurance mandates and describes general/product liability as risk coverages; Florida DFS describes general liability and products-completed-operations as optional coverages while noting workers’ compensation, commercial auto and license-specific requirements can apply. No reviewed authority establishes a universal GL or product-liability purchase mandate for this exact model. This is not legal clearance; supplier/platform contracts and prudent risk protection remain separate gates.
+- **Automation capacity:** Fourteen tasks are visible: three active, seven paused and four finished. Active tasks are Original Trend Content, Rising Son Launch Ops and Supplier Outreach & Product. Rising Son Finance remains paused. No task was swapped: none of the active tasks was genuinely idle or redundant, and the Finance work remains blocked by the same supplier, FDACS and hosted-mailbox inputs. Configuration was preserved.
+
+#### Changes made in this run
+
+- Reverified the public site, redirects, Founding 40 terms, canonicals, robots, sitemap, checkout lock and public DNS/mail baseline.
+- Reconciled Supplier and Finance status into this command center.
+- Reviewed current official Florida/federal sources to keep statutory, contractual and prudent insurance questions separate.
+- Made no checkout, DNS, mailbox, supplier, payment, insurance or automation changes.
+
+#### Blockers
+
+1. **Hosted mailbox:** Supported access to the actual `hello@therisingsoncoffee.com` Inbox/Sent and delivered headers is unavailable. Connected Gmail is `therisingsoncoffee@gmail.com` and must not be used to send supplier or FDACS messages because it can substitute the Gmail identity. Existing threads, bounces and attachments cannot yet be reconciled safely.
+2. **FDACS classification:** No written answer identifies whether Rising Son needs a permit for the exact no-home-handling model or, if so, the precise permit type, fee, renewal period and inspection/location treatment.
+3. **Supplier evidence:** No primary or two contingencies meet the complete economics, product, fulfillment, legal-role, facility/license, food-safety, allergen, traceability, recall, COI, indemnity and label-allocation gates.
+4. **Finance/risk:** No insurer-issued indication or supplier-issued complete quote exists; compliance/insurance budget remains unknown, not zero.
+
+#### Owner decisions (not yet due)
+
+- Final supplier and product selection after comparative evidence and samples.
+- Insurance limits/options and whether to bind after insurer-issued indications and contract requirements are known.
+- Final price, Founding 40 benefit and commercial-launch authorization after economics and compliance gates close.
+
+#### Next three priorities
+
+1. Restore supported hosted-mailbox access and complete a received-header self-test proving delivered `From: hello@therisingsoncoffee.com`; then reconcile Inbox, Sent, bounces and attachments before any nonduplicate outreach.
+2. From that hosted mailbox, follow up on the existing FDACS request for a written exact-model classification, including permit applicability, permit class, precise fee, renewal and inspection/location treatment.
+3. Qualify Berk’s, Ross Street and Raptis against the full Original/Decaf economics, blind-DTC, facility/license, food-safety, lot-traceability, recall, COI, indemnity and final-label evidence checklist; feed verified inputs to Finance and obtain insurer-issued comparable indications.
+
+#### Official references reviewed
+
+- Florida Statutes §500.12: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0500/Sections/0500.12.html
+- FDACS retail food program: https://www.fdacs.gov/Business-Services/Food-Establishments/Retail-Food-Program
+- FDACS retail permit page: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Retail-Food-Establishment-Permit
+- U.S. SBA business insurance overview: https://www.sba.gov/counseling/launch-your-business/
+- Florida DFS small-business insurance guide: https://www.myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/small-business-guide.pdf
