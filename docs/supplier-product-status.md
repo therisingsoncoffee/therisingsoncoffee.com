@@ -544,3 +544,35 @@ First-party sources reviewed 2026-12-07:
 - https://blackinkcoffee.com/pages/contact
 - https://blackinkcoffee.com/pages/return-policy
 - https://blackinkcoffee.com/policies/shipping-policy
+
+
+## Supplier run update — 2026-12-08
+
+### Mailbox and duplicate control
+- Connected Gmail search across the previous 120 days found the known September 23 supplier and FDACS outbound messages, but no inbound supplier reply. An exact full-history search found no message to or from `cercacoffee.com`.
+- Those results inspect only `therisingsoncoffee@gmail.com`. The separately hosted `hello@therisingsoncoffee.com` Inbox, Sent, bounces, attachments and received headers remain inaccessible. The old Gmail test thread demonstrates the identity-risk context but does not prove a current recipient-delivered `From: hello@therisingsoncoffee.com` header.
+- Gmail was kept read-only. No supplier email, contact form, sample request, account, subscription, payment, agreement, volume commitment or product selection was submitted.
+
+### New research screen: Cerca Coffee Roasters
+- Cerca's official site says it roasts fresh to order, applies customer branding and sends orders directly to consumers through a Shopify workflow; the public program says no MOQ, 1–2 business-day roasting, estimated 3–5 day U.S. delivery and $5 flat shipping per continental-U.S. order from December 1, 2026.
+- Public starting economics are **advertised terms, not a Rising Son quote**: 8 oz from $12, 12 oz from $15 and 16 oz from $20, with the Cerca Shopify subscription from $20/month. Exact SKU, roast, grind, label, packaging, handling, tax and exception costs remain unverified.
+- The current lineup includes ground and whole-bean Colombian Decaf Serenity. Brazil Guaxupé (dark chocolate, bright citrus, roasted hazelnut; medium body/mild acidity), Brazil Salmo Plus Natural (milk chocolate, golden raisin, roasted peanuts; light body/mild acidity) and Volcanic Heights (cocoa, dried fruit, gentle nuttiness; rich body/medium acidity) are preliminary Original screens only. Roast-level choice, earthy character, perceived bitterness, clean aftertaste and the closest Decaf pairing require samples and written confirmation.
+- Public sample kits are paid ($16 one coffee, $29 two, $49 four, plus the stated shipping policy). No sample was ordered because paid samples require owner approval.
+- The public site does not establish the contracting legal entity, facility name/address, applicable food licences, FDA registration status or exemption, food-safety/preventive-controls and sanitation evidence, allergen controls, lot-to-customer traceability, recall procedure/contact/mock recall, products/completed-operations COI, additional-insured capability, indemnity, or label/recall responsibility allocation.
+- The public price does not establish complete delivered economics, branded parcel/return identity, packaging and label charges, storage treatment, subscription-order behavior, payment terms, zone exceptions, SLA remedies or replacement policies for Rising Son.
+- Cerca is a **research-stage screen only**, not a viable primary or contingency. It does not displace the held qualification queue pending hosted-mail review: Berk's Beans → Ross Street Roasting → Raptis Coffee.
+
+### Prepared but unsent
+- A comprehensive qualification draft was saved at `docs/supplier-outreach-drafts/cerca-coffee-2026-12-08.md`.
+- The draft separates mandatory operating/compliance evidence from optional third-party certifications, requests Original/Decaf recommendations and samples, and covers complete economics, blind fulfillment, legal roles, facility/licensing/FDA status, food safety, allergens, traceability, recall, COI/additional insured, indemnity, label responsibility and flavored-coffee ingredient/allergen documentation.
+- It must remain unsent until the hosted mailbox is accessible, its Inbox/Sent/bounces are reconciled, and a received-header self-test proves exactly `From: hello@therisingsoncoffee.com`.
+
+### Viability count
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+First-party sources reviewed 2026-12-08:
+- https://www.cercacoffee.com/
+- https://www.cercacoffee.com/contact
+- https://www.cercacoffee.com/about
