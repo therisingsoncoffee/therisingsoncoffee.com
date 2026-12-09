@@ -576,3 +576,38 @@ First-party sources reviewed 2026-12-08:
 - https://www.cercacoffee.com/
 - https://www.cercacoffee.com/contact
 - https://www.cercacoffee.com/about
+
+
+## Supplier run update — 2026-12-09
+
+### Mailbox and duplicate control
+- The connected account authenticates as `therisingsoncoffee@gmail.com`. Gmail lists `Hello@therisingsoncoffee.com` as an accepted send-as alias, but that configuration does not prove what a recipient receives and does not provide the separately hosted Inbox/Sent folders. The controlling evidence remains that Gmail can substitute the Gmail identity.
+- A connected-Gmail search for supplier/roaster/coffee/private-label/quote/sample/COI/recall/traceability/FDACS messages during the previous 14 days returned no results. An exact full-history search found no message to or from `risingtideroastcollab.com`.
+- The hosted `hello@therisingsoncoffee.com` Inbox, Sent, bounces, attachments and received headers remain inaccessible. Gmail was kept read-only; no email, form, account, sample request, subscription, payment, agreement or volume commitment was submitted.
+
+### New research screen: Rising Tide Roast Collaborative
+- Official pages identify Rising Tide Roast Collaborative at 1606 West Stassney Lane, Unit 2, Austin, Texas 78745 and describe private/white label, co-packing, packaging, retail/wholesale fulfillment and logistics from a single production operation.
+- The white-label sample line includes House Blend and a Mexico EA Sugarcane Decaf. The Decaf is publicly described as medium roast with brown sugar, crisp apple and cinnamon notes. Exact Original fit, perceived acidity/bitterness, clean aftertaste, full-flavor pairing, whole-bean/ground availability and production consistency require written confirmation and samples.
+- Public materials describe “low minimums,” while the broader production page says programs scale from 100 lb. The exact first-run minimum, per-SKU/mixed-SKU treatment, inventory/storage model and complete delivered economics are therefore unresolved. Public sample bags are $15, so no sample was ordered.
+- “Retail fulfillment” and “logistics” do not by themselves prove stored, blind individual direct-to-customer parcels. Exterior/return identity, pick/pack, 1/2/3-bag shipping matrix, integrations, subscriptions, payment terms, SLAs, stockout handling and binding replacement/recall remedies remain unverified.
+- Mandatory evidence remains missing: contracting entity; legal manufacturer/packer/distributor roles; facility licenses and FDA registration status or exemption; food-safety/preventive-controls, sanitation, allergen and supplier-approval evidence; lot-to-customer traceability; recall/withdrawal process and mock-recall evidence; products/completed-operations COI and additional-insured capability; indemnity; and label/recall responsibility allocation.
+- Rising Tide is **research-stage only**. The apparent 100 lb starting lane may be incompatible with the current low-cash validation model unless a written quote establishes a smaller stored/DTC program. It does not displace the held qualification queue: Berk’s Beans → Ross Street Roasting → Raptis Coffee.
+
+### Prepared but unsent
+- A comprehensive qualification draft was saved at `docs/rising-tide-supplier-qualification-draft-2026-12-09.md`.
+- It separates mandatory evidence from optional certifications and covers the full Original/Decaf, economics, blind-DTC, legal-role, facility/licensing, food-safety, allergen, traceability, recall, COI, indemnity and label checklist.
+- It must remain unsent until the hosted mailbox is accessible, Inbox/Sent/bounces are reconciled, and a recipient-side header test proves exactly `From: hello@therisingsoncoffee.com`.
+
+### Queue and viability
+- Held qualification order: **Berk’s Beans → Ross Street Roasting → Raptis Coffee**.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+First-party sources reviewed 2026-12-09:
+- https://www.risingtideroastcollab.com/
+- https://www.risingtideroastcollab.com/pages/roast-to-order
+- https://www.risingtideroastcollab.com/pages/samples
+- https://www.risingtideroastcollab.com/products/mexico-sugarcane-decaf-sample
+- https://www.risingtideroastcollab.com/pages/contact
+- https://www.risingtideroastcollab.com/pages/about-us
