@@ -611,3 +611,39 @@ First-party sources reviewed 2026-12-09:
 - https://www.risingtideroastcollab.com/products/mexico-sugarcane-decaf-sample
 - https://www.risingtideroastcollab.com/pages/contact
 - https://www.risingtideroastcollab.com/pages/about-us
+
+## Supplier run update — 2026-12-11
+
+### Mailbox and duplicate control
+- The connected account authenticates as `therisingsoncoffee@gmail.com`. Gmail lists `Hello@therisingsoncoffee.com` as an accepted send-as alias, but alias configuration is not recipient-delivered-header proof and does not expose the separately hosted Inbox/Sent folders.
+- A connected-Gmail search after 2026-12-09 found no supplier, roaster, private-label, fulfillment, quote, COI or insurance message. A full-history targeted search found no OZO Coffee or `ozocoffee.com` thread.
+- Gmail remained read-only because it can substitute the Gmail identity. The separately hosted `hello@therisingsoncoffee.com` Inbox/Sent/bounces and received headers remain inaccessible, so delivered-From verification and duplicate-thread reconciliation cannot be completed. No email, form, sample request, account, subscription, payment, agreement or volume commitment was submitted.
+- Contour Coffee and Operator Coffee surfaced during discovery but were already in the tracker. The duplicate check stopped both from being added again.
+
+### New research screen: OZO Coffee Roasters
+- Official pages describe private-label roasting, packaging and label application from OZO's Boulder operation, nationwide finished-coffee shipping, a certified-organic facility, custom or existing coffees, and an Organic Decaf Blend.
+- Public language says private-label coffee can be shipped directly to customers, but it does **not** establish the required supplier-stored, blind, one-order-at-a-time DTC model. Parcel identity, return address, order ingestion, pick/pack, tracking handoff and consumer-order traceability remain unverified.
+- The exact stable Original, sensory fit, Decaf process documents, whole-bean/ground variants and closest Original/Decaf pairing require written confirmation and samples.
+- Complete unit, setup, bag, label, application, storage, pick/pack and one-/two-/three-bag shipping economics; MOQ; payment terms; normal/peak SLA; subscriptions/integrations; and binding replacement/remedy terms remain UNKNOWN. Public retail prices are not a Rising Son quote.
+- Mandatory evidence remains missing: contracting entity and legal manufacturer/packer/distributor roles; applicable facility licenses and FDA registration status or exemption; food-safety/preventive-controls, sanitation, allergen and supplier-approval evidence; lot-to-customer traceability; recall procedure/contact and mock-recall evidence; products/completed-operations COI and additional-insured capability; indemnity; and final-label/recall responsibility allocation.
+- Optional organic or other certifications still require certificate scope and expiration and do not replace the mandatory controls above.
+- OZO is **research-stage only** and is not promoted into the held queue.
+
+### Prepared but unsent
+- A comprehensive qualification draft was saved at `docs/ozo-coffee-supplier-qualification-draft-2026-12-11.md`.
+- The first pass/fail question is whether OZO supports supplier-stored, blind, individual DTC fulfillment. The draft then covers Original/Decaf samples and sensory targets, whole bean/ground, sizes, MOQ, complete economics, subscriptions, warehousing, pick/pack, shipping, integrations, legal roles, facility/licensing/FDA status, food safety, allergens/flavors, traceability, recall, COI/additional insured, indemnity, label allocation and remedies.
+- It must remain unsent until the hosted mailbox is accessible, Inbox/Sent/bounces are reconciled and a recipient-side header test proves exactly `From: hello@therisingsoncoffee.com`.
+
+### Queue and viability
+- Held qualification order: **Berk's Beans → Ross Street Roasting → Raptis Coffee**.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+First-party sources reviewed 2026-12-11:
+- https://ozocoffee.com/pages/private-label-specialty-coffee-roaster
+- https://ozocoffee.com/pages/wholesale-coffee
+- https://ozocoffee.com/pages/wholesale-coffee-supplier
+- https://ozocoffee.com/collections/all-coffee
+- https://ozocoffee.com/policies/shipping-policy
+
