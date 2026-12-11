@@ -1741,3 +1741,56 @@ Official sources reviewed 2026-11-29:
 - Florida DFS Small Business Owners’ Insurance Guide: https://www.myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/small-business-guide.pdf
 - U.S. SBA business-insurance overview: https://www.sba.gov/counseling/launch-your-business/
 - FDA food-business and facility-registration overview: https://www.fda.gov/food/food-industry/how-start-food-business
+
+
+## 2026-12-11 supervising launch-operations check
+
+### Compact command center
+
+**Launch state:** **NOT READY FOR PAID ORDERS.** Checkout remains disabled. No launch gate cleared today.
+
+#### Verified facts and changes
+
+- **Public site:** Live browser checks on 2026-12-11 confirmed that both HTTP apex and HTTPS `www` redirect to `https://therisingsoncoffee.com/`. The HTTPS apex and `/founding40/` load successfully.
+- **Canonical / Founding 40:** The live home canonical is `https://therisingsoncoffee.com/`; the Founding 40 canonical is `https://therisingsoncoffee.com/founding40/`. Founding 40 remains a free, nonbinding reservation with no payment today; a qualifying purchase would occur only after the complete verified offer is presented.
+- **Discovery / checkout:** Live `robots.txt` allows crawling, disallows `/thanks.html` and points to the HTTPS sitemap. The live sitemap lists Home, Founding 40, Story, Privacy and Terms. The live checkout control is disabled and states “No orders or payments are being accepted.” Repository `checkout-config.js` remains `enabled: false` with an empty payment link.
+- **Pages / DNS safety:** GitHub repository metadata reports `has_pages: true`; `CNAME` remains `therisingsoncoffee.com`, and the working live HTTPS site is consistent with the configured Pages deployment. Raw DNS enumeration was unavailable in this execution environment. The last verified baseline therefore remains the December 8 set: four GitHub Pages A records, `www` CNAME to `therisingsoncoffee.github.io`, Porkbun forwarding MX, SPF `v=spf1 include:_spf.porkbun.com ~all`, present `default._domainkey` DKIM, and DMARC `p=quarantine`. No Pages, DNS, MX, SPF, DKIM or DMARC setting was changed.
+- **Hosted-mail / FDACS:** The connected mailbox is `therisingsoncoffee@gmail.com`; Gmail lists `Hello@therisingsoncoffee.com` as an accepted send-as alias, but this does not prove the recipient-delivered From identity or expose the separately hosted Inbox/Sent folders. A fresh search found only the September 23 sent classification request and no FDACS reply. Gmail was not used for outreach.
+- **Regulatory:** Florida Statutes §500.12 requires a permit for a person or business operating a food establishment, subject to listed exceptions, and caps most permit fees at $650 while requiring annual renewal. FDACS public pages distinguish retail sellers from wholesale/manufactured facilities, but they do not conclusively classify this exact no-premises model: supplier sourced/roasted, Rising Son branded, supplier packed/stored/direct-shipped, no home handling. Permit applicability, exact class, precise fee, renewal date and inspection/location treatment remain unknown; no permit amount is budgeted.
+- **Insurance legal split:** Florida DFS describes general liability and products/completed-operations under optional coverages. No reviewed Florida or federal authority establishes a universal GL or product-liability purchase mandate for this exact model. This is not legal clearance: workers’ compensation, commercial auto, licensing/local rules, supplier/platform contracts and prudent products/completed-operations/recall/cyber protection remain separate questions.
+- **Supplier coordination:** No new verified supplier evidence since December 10. Primary = **0**; contingencies = **0**. Held qualification order remains Berk’s Beans → Ross Street Roasting → Raptis Coffee. No supplier-issued complete Original/Decaf economics, paired samples, blind individual-DTC proof, legal-role/facility/licence/FDA evidence, food-safety/allergen packet, lot-to-customer traceability, recall procedure/contact, current products/completed-operations COI/additional-insured terms, indemnity, or supplier-reviewed final compliant label is archived.
+- **Finance coordination:** Complete supplier quotes = **0**; insurer-issued Rising Son indications = **0**. Delivered COGS, margins, bag-size decision, break-even, cash-to-open, subscription case, CAC/retention, Founding 40 tumbler economics, final price and compliance/insurance budget remain **unknown**, not zero.
+- **Automation capacity:** Supported lookups confirmed three active core tasks—Original Trend Content, Rising Son Launch Ops and Supplier Outreach & Product—plus seven paused and four finished tasks. The active tasks are nonredundant; Finance remains appropriately paused while supplier, FDACS, insurance and mailbox inputs are absent. No task was paused, resumed or swapped, and no persistent self-management capability is claimed.
+
+#### Changes made today
+
+- Revalidated the live site, redirects, Founding 40 terms, canonicals, robots, sitemap and checkout lock.
+- Rechecked Pages metadata, repository controls, connected-mail identity, the FDACS thread and official Florida/federal regulatory and insurance sources.
+- Reconciled Supplier and Finance workstreams into this command center.
+- Made no checkout, payment, DNS, mailbox, supplier, insurance, permit or automation change.
+
+#### Blockers
+
+1. Supported access to the actual hosted `hello@therisingsoncoffee.com` Inbox/Sent and a recipient-side header test proving exact delivered From identity.
+2. FDACS’s written exact-model classification, including permit applicability and exact permit, fee, renewal and inspection/location terms if applicable.
+3. One verified primary and two independent contingencies meeting the complete product, economics, fulfillment, legal-role, facility/licence/FDA, food-safety, traceability, recall, COI, indemnity and final-label evidence gates.
+4. Comparable insurer-issued indications and the owner’s insurance decision, followed by final economics and explicit commercial-launch authorization.
+
+#### Owner decisions
+
+- **None newly required today.** Keep checkout disabled.
+- Later, after evidence is complete: select supplier/products, decide insurance scope and limits, approve final price and Founding 40 offer, and explicitly authorize commercial launch.
+
+#### Next three priorities
+
+1. Restore supported hosted-mailbox visibility, complete a recipient-side header test for `From: hello@therisingsoncoffee.com`, and reconcile Inbox, Sent, bounces and attachments before any nonduplicate follow-up.
+2. From the verified hosted mailbox, obtain and archive FDACS’s written classification for the exact operating model, including the precise permit, fee, renewal and inspection/location treatment if applicable.
+3. Qualify Berk’s, Ross Street and Raptis against the full Original/Decaf economics and evidence checklist, then feed verified inputs to Finance for insurer-issued comparisons and final unit economics while checkout remains locked.
+
+#### Official references reviewed
+
+- Florida Statutes §500.12: https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0500%2FSections%2F0500.12.html
+- FDACS retail permit: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Retail-Food-Establishment-Permit
+- FDACS wholesale/manufactured permit: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Wholesale-Manufactured-Food-Establishment-Permit
+- Florida DFS Small Business Owners’ Insurance Guide: https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/small-business-guide.pdf
+- FDA food-business overview: https://www.fda.gov/food/food-industry/how-start-food-business
