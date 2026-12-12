@@ -647,3 +647,42 @@ First-party sources reviewed 2026-12-11:
 - https://ozocoffee.com/collections/all-coffee
 - https://ozocoffee.com/policies/shipping-policy
 
+
+
+## Supplier run update — 2026-12-12
+
+### Mailbox and duplicate control
+- The connected account still authenticates as `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` mailbox.
+- A connected-Gmail search after 2026-12-11 found no supplier, roaster, private-label, fulfillment, quote, sample, COI, recall, traceability or FDACS message. A full-history exact search found no Café Nairobi or `cafenairobi.com` thread.
+- Gmail remained read-only because it can substitute the Gmail identity. The hosted Inbox, Sent, bounces, attachments and received headers remain inaccessible, so delivered-From verification and prior-thread reconciliation cannot be completed. No email, contact form, sample request, account, subscription, payment, agreement, product selection or volume commitment was submitted.
+- Café Nairobi was absent from the tracker before this run, so adding it did not create a duplicate.
+
+### New research screen: Café Nairobi
+- Official pages publicly claim private-label sourcing, custom packaging, on-demand production, dropshipping, warehousing, roasting, order fulfillment and customer service from the roastery to the customer’s door. Those claims make Café Nairobi worth a written qualification, but they do not yet establish the required blind one-order-at-a-time workflow, parcel/return identity, integration, tracking handoff, subscription support or complete economics.
+- Public product materials offer light, medium, dark, custom, espresso, cold-brew, Decaf and Half Caff options; whole bean and multiple grind sizes are public. The Decaf Kenyan Coffee is described as water-processed, low-acid, smooth and full-bodied with chocolate, subtle fruit and caramel. Exact private-label Original/Decaf eligibility, stable pairing, process declaration, year-round availability and fit to Rising Son’s sensory target require written confirmation and samples.
+- The FAQ says a private-label MOQ and setup fee are required but publishes neither amount, while the private-label page also claims on-demand production and the ability to start small. Complete unit, setup, bag, label, application, storage, pick/pack, integration, subscription and one-/two-/three-bag shipping economics remain **UNKNOWN**. Retail and marketplace prices are not a Rising Son quote.
+- Public operating-location statements require reconciliation before qualification: the private-label page names a warehousing/roasting/fulfillment operation in Lebanon, Kansas; product and editorial pages say coffee is freshly roasted in Jacksonville, Florida; the contact page names St. Augustine, Florida; and the terms identify Café Nairobi, Inc. at a Delaware address. The terms also mention third-party dropshipping for select items.
+- Therefore the exact contracting entity; sourcing/importing, manufacturing/roasting, grinding, packing/labeling, warehousing/fulfillment, distributing and shipping roles; every handling facility; applicable licences/FDA status; and any co-packer/3PL/subcontractor remain unverified.
+- Mandatory food-safety/preventive-controls, sanitation, allergen/cross-contact, supplier-approval and product-release evidence; ingredient/green-lot-to-consumer traceability; recall/withdrawal procedure/contact/mock-recall result; current products/completed-operations COI; additional-insured capability; indemnity; and final-label/recall responsibility allocation remain missing.
+- Public statements about independent lab testing are optional supporting evidence only. The current report, tested lot/sample relationship, laboratory scope and dates must be supplied and do not replace the mandatory controls above.
+- Café Nairobi is **research-stage only** and is not promoted into the held qualification queue.
+
+### Prepared but unsent
+- A comprehensive qualification draft was saved at `docs/cafe-nairobi-supplier-qualification-draft-2026-12-12.md`.
+- The first pass/fail questions reconcile legal entity, facilities and operating roles and confirm supplier-controlled blind individual DTC. The draft then covers Original/Decaf samples and sensory targets, whole bean/ground, sizes, MOQ, complete costs, subscriptions, warehousing, pick/pack, shipping, integrations, food safety, flavors/allergens, traceability, recall, COI/additional insured, indemnity, final-label allocation and remedies.
+- It must remain unsent until the hosted mailbox is accessible, Inbox/Sent/bounces/attachments are reconciled and a recipient-side header test proves exactly `From: hello@therisingsoncoffee.com`.
+
+### Queue and viability
+- Held qualification order: **Berk’s Beans → Ross Street Roasting → Raptis Coffee**.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+First-party sources reviewed 2026-12-12:
+- https://cafenairobi.com/pages/private-label
+- https://cafenairobi.com/pages/faq
+- https://cafenairobi.com/products/decaf-kenyan-coffee
+- https://cafenairobi.com/blogs/articles/water-processed-decaf-explained
+- https://cafenairobi.com/policies/refund-policy
+- https://cafenairobi.com/policies/terms-of-service
+- https://cafenairobi.com/pages/contact-us
