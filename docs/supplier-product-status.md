@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-12-04 (America/New_York)_
+_Last updated: 2026-12-13 (America/New_York)_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -686,3 +686,41 @@ First-party sources reviewed 2026-12-12:
 - https://cafenairobi.com/policies/refund-policy
 - https://cafenairobi.com/policies/terms-of-service
 - https://cafenairobi.com/pages/contact-us
+
+## Supplier run update — 2026-12-13
+
+### Mailbox and duplicate control
+
+- The connected account again authenticated as `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` Inbox/Sent.
+- A fresh connected-Gmail search for supplier, roaster, private-label, fulfillment, quote, sample, COI, recall, traceability or FDACS messages after 2026-12-11 returned no result. Full-history searches returned no Berk’s, Ross Street, Raptis or Café Nairobi thread in connected Gmail.
+- Gmail remained read-only because it can substitute the Gmail identity. The hosted Inbox, Sent, bounces, attachments and received headers remain inaccessible, so delivered-From verification and duplicate reconciliation cannot be completed. No email, contact form, sample request, account, subscription, payment, agreement, product selection or volume commitment was submitted.
+
+### New supplier screen: Peacemaker Coffee Company — screened out
+
+- Peacemaker’s official co-packaging page publicly describes private-label roasting, grinding, filling and sealing, including regular and Swiss Water Process Decaf options.
+- The same page explicitly says finished orders ship to the brand, the brand applies its labels, and Peacemaker does not dropship to customers.
+- That fails Rising Son’s mandatory operating model: supplier sources/roasts, applies Rising Son-branded compliant packaging/labeling, stores inventory/materials, maintains batch traceability and blind-ships individual customer orders. Rising Son will not receive, label, store or handle coffee at home.
+- Peacemaker was therefore recorded as `SCREENED_OUT_FAILS_MANDATORY_SUPPLIER_PACKAGED_BLIND_DTC_MODEL`. No qualification draft or outreach was created because the public disqualification is explicit.
+
+### Current queue and unresolved evidence
+
+- Held qualification order remains **Berk’s Beans → Ross Street Roasting → Raptis Coffee**.
+- Berk’s current official pages continue to make it the strongest independent-roaster public screen, but public claims are not a Rising Son quote or documentary qualification. The held comprehensive request remains unsent.
+- Complete Rising Son-specific Original/Decaf economics, paired samples, blind parcel identity, legal manufacturer/packer/distributor roles, facility licences/FDA status, food-safety/allergen controls, lot-to-customer traceability, recall/withdrawal procedure and contact, current products/completed-operations COI, additional-insured/indemnity terms and supplier-reviewed final label remain missing for every candidate.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+### Exact blocker before contact
+
+The next qualification messages cannot be sent safely until supported access to the actual hosted `hello@therisingsoncoffee.com` mailbox permits:
+
+1. Inbox/Sent/bounce/attachment reconciliation for prior supplier threads;
+2. a recipient-side header self-test proving the delivered identity is exactly `From: hello@therisingsoncoffee.com`; and
+3. confirmation that Berk’s, Ross Street and Raptis have not already been contacted through the hosted account.
+
+First-party sources reviewed 2026-12-13:
+
+- https://www.peacemakercoffeecompany.com/co-packaging
+- https://berksbeans.com/coffee-dropship-program/
+- https://berksbeans.com/private-label-coffee/
