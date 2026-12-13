@@ -1849,3 +1849,56 @@ Official sources reviewed 2026-11-29:
 - FDACS wholesale/manufactured permit: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Wholesale-Manufactured-Food-Establishment-Permit
 - Florida DFS Small Business Owners’ Insurance Guide: https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/small-business-guide.pdf
 - FDA food-business overview: https://www.fda.gov/food/food-industry/how-start-food-business
+
+## 2026-12-13 supervising launch-operations check
+
+### Compact command center
+
+**Launch state:** **NOT READY FOR PAID ORDERS.** Checkout remains disabled. No commercial gate cleared today.
+
+#### Verified facts and substantive changes
+
+- **HTTPS, redirects and canonicals:** Direct live checks confirmed that HTTP apex and HTTPS `www` resolve to `https://therisingsoncoffee.com/`. The HTTPS apex and `/founding40/` load successfully. Their live canonicals remain `https://therisingsoncoffee.com/` and `https://therisingsoncoffee.com/founding40/`.
+- **Founding 40 / checkout:** Founding 40 remains a free, nonbinding reservation with no payment today; a qualifying purchase occurs only after the complete verified offer is presented. The live homepage shows a disabled `Checkout Locked` control and “No orders or payments are being accepted.” Repository `checkout-config.js` remains `enabled: false` with an empty payment link.
+- **Robots and sitemap:** Live `robots.txt` allows crawling, disallows `/thanks.html`, and points to the HTTPS-apex sitemap. Live `sitemap.xml` lists Home, Founding 40, Story, Privacy and Terms on the HTTPS apex.
+- **Pages and DNS safety:** GitHub metadata reports Pages enabled and repository `CNAME` remains `therisingsoncoffee.com`. Google Public DNS returned all four GitHub Pages apex A records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `www` CNAME `therisingsoncoffee.github.io`. Mail records remain present: MX `10 fwd1.porkbun.com` and `20 fwd2.porkbun.com`; SPF `v=spf1 include:_spf.porkbun.com ~all`; selector `default` DKIM TXT present; DMARC `p=quarantine`. No Pages, DNS, MX, SPF, DKIM or DMARC setting was changed.
+- **Hosted mail / FDACS:** The connected mailbox remains `therisingsoncoffee@gmail.com`, not the separately hosted `hello@` Inbox/Sent. A fresh connected-Gmail search found only the September 23 sent FDACS classification request and no FDACS reply; no relevant recent supplier message was found. Gmail was kept read-only because alias display is not recipient-delivered-header proof and does not expose the hosted mailbox. No outreach was sent.
+- **Regulatory classification:** Florida Statutes §500.12 requires a permit for a person or business operating a covered food establishment, subject to listed exceptions, caps most permit fees at $650 and requires annual renewal. FDACS public materials include direct-to-consumer sellers of prepackaged foods, but do not conclusively classify this exact no-premises model: supplier sourced/roasted, Rising Son branded, supplier packed/stored/direct-shipped, no home handling. Permit applicability, exact class, precise fee, renewal date and inspection/location treatment remain unknown. No permit amount is budgeted.
+- **Insurance legal split:** Florida DFS describes general liability and products/completed-operations as optional risk coverages. No reviewed Florida or federal authority establishes a universal GL or product-liability purchase mandate for this exact model. This is not legal clearance: workers’ compensation, commercial auto, local/license rules, supplier/platform contracts and prudent products/completed-operations, recall and cyber protection remain separate questions.
+- **Supplier coordination:** Verified primary = **0**; verified contingencies = **0**. The held qualification queue remains Berk’s Beans → Ross Street Roasting → Raptis Coffee. Café Nairobi was added as research-stage only. Its public materials claim private-label, custom packaging, on-demand production, dropshipping, warehousing, roasting, fulfillment and customer service, but public entity/facility references conflict among Kansas, Jacksonville, St. Augustine and Delaware. Its legal entity, facilities and operating roles therefore require written reconciliation; it was not promoted to a contingency.
+- **Supplier evidence:** No complete supplier-issued Original/Decaf quote, paired sample result, blind individual-DTC proof, legal-role/facility/licence/FDA packet, food-safety/allergen controls, lot-to-customer traceability, recall/withdrawal procedure and mock-recall result, current products/completed-operations COI, additional-insured/indemnity terms, or supplier-reviewed final compliant label is archived.
+- **Finance coordination:** Complete supplier quotes = **0**; insurer-issued Rising Son indications = **0**. Delivered COGS, margins, bag-size choice, break-even, cash-to-open, subscription case, CAC/retention, Founding 40 tumbler economics, final price and compliance/insurance budget remain **unknown**, not zero.
+- **Automation capacity:** Fourteen tasks are visible: three active, seven paused and four finished. Active tasks are Original Trend Content, Rising Son Launch Ops and Supplier Outreach & Product. Finance remains paused while supplier, FDACS, insurer and hosted-mail inputs are absent. The active tasks are nonredundant and no higher-value temporary task requires a slot, so no automation was paused, resumed or swapped. Configuration was preserved; no persistent self-management capability is claimed.
+
+#### Changes made today
+
+- Revalidated the deployed site, domain redirects, Founding 40 terms, canonicals, robots, sitemap, checkout lock, Pages state and public web/mail DNS baseline.
+- Rechecked connected-mail identity and the FDACS thread, then reconciled Supplier and Finance evidence into this command center.
+- Added Café Nairobi only as a conflicted research-stage supplier screen; no supplier was selected or promoted.
+- Updated this launch-readiness record only. No checkout, payment, Pages, DNS, mailbox, supplier, insurance, permit or automation setting was changed.
+
+#### Blockers
+
+1. Supported access to the actual hosted `hello@therisingsoncoffee.com` Inbox/Sent, bounces, attachments and a recipient-side header test proving exact delivered From identity.
+2. FDACS’s written exact-model classification, including permit applicability and exact permit, fee, renewal and inspection/location treatment if applicable.
+3. One verified primary and two independent contingencies meeting the complete product, economics, fulfillment, legal-role, facility/licence/FDA, food-safety, traceability, recall, COI, indemnity and final-label evidence gates.
+4. Comparable insurer-issued indications and the owner’s insurance decision, followed by final economics and explicit commercial-launch authorization.
+
+#### Owner decisions
+
+- **None newly required today. Keep checkout disabled.**
+- Later, after evidence is complete: select supplier/products, decide insurance scope and limits, approve final price and Founding 40 offer, and explicitly authorize commercial launch.
+
+#### Next three priorities
+
+1. Restore supported hosted-mailbox visibility, complete a recipient-side header test for `From: hello@therisingsoncoffee.com`, and reconcile Inbox, Sent, bounces and attachments before any nonduplicate follow-up.
+2. From the verified hosted mailbox, obtain and archive FDACS’s written classification for the exact operating model, including the precise permit, fee, renewal and inspection/location treatment if applicable.
+3. Qualify Berk’s, Ross Street and Raptis against the full Original/Decaf economics and evidence checklist, then feed verified inputs to Finance for insurer-issued comparisons and final unit economics while checkout remains locked.
+
+#### Official references reviewed
+
+- Florida Statutes §500.12: https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0500%2FSections%2F0500.12.html
+- FDACS retail permit: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Retail-Food-Establishment-Permit
+- FDACS wholesale/manufactured food program: https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Wholesale-Manufactured-Food-Program
+- Florida DFS Small Business Owners’ Insurance Guide: https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/small-business-guide.pdf
+- FDA food-business overview: https://www.fda.gov/food/food-industry/how-start-food-business
