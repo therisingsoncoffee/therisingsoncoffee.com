@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-12-13 (America/New_York)_York)_
+_Last updated: 2026-12-14 (America/New_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -724,3 +724,42 @@ First-party sources reviewed 2026-12-13:
 - https://www.peacemakercoffeecompany.com/co-packaging
 - https://berksbeans.com/coffee-dropship-program/
 - https://berksbeans.com/private-label-coffee/
+
+
+## Supplier run update — 2026-12-14
+
+### Mailbox and duplicate control
+
+- The connected account authenticated as `therisingsoncoffee@gmail.com`. Its only primary/default identity is Gmail; `Hello@therisingsoncoffee.com` appears as an accepted send-as alias, but an alias setting or stored Sent header does not prove the recipient received that exact From identity.
+- Fresh connected-Gmail searches found no relevant supplier/private-label/quote/sample/COI/recall/traceability message during the prior 14 days and no full-history Berk’s Beans, Ross Street Roasting, Raptis Coffee or Peacemaker thread. The only FDACS result remains the September 23 outbound classification request.
+- Gmail remained read-only for supplier outreach. The actual hosted `hello@therisingsoncoffee.com` Inbox/Sent/bounces/attachments and received headers remain inaccessible, so duplicate reconciliation and recipient-delivered From proof cannot be completed. No email, draft, contact form, sample request, account, payment, agreement, product selection or volume commitment was created or sent.
+
+### Berk’s Beans evidence refresh — still research-stage
+
+- Current first-party pages continue to support the strongest public operational screen in the held queue: one-order-at-a-time nationwide dropshipping; supplier roasting, grinding, bagging and front-label application; plain outer boxes; 6-bag initial proof run followed by single-bag dropship orders; 6 oz, 12 oz, 24 oz, 2 lb and 5 lb formats; whole bean plus drip, espresso, French press and pour-over grinds; Decaf availability; and 48-hour dropship handling as a public target.
+- Current public private-label reference terms are $13 per roasted pound, described as $9.75 coffee in a 12 oz bag; $1 front-label/stock-bag fee; optional $0.50 back label; $125 one-time artwork/setup; 50% deposit at proof approval and balance before shipment. The dropship page separately says weekly billing for wholesale, pick/pack and postage to a card on file. These are public screening terms for different workflows, not a Rising Son quote; every inclusion, payment timing and dropship charge must be reconciled in writing.
+- Public claims of an FDA-registered Concord facility are not documentary evidence of current registration, facility scope, licences, food-safety controls, traceability, recall capability, insurance or label compliance. Berk’s remains unverified until the complete qualification packet and paired Original/Decaf samples are obtained.
+
+### New screen-out: Fresh Roasted Coffee
+
+- Current first-party co-packing/private-label materials state that private label can include supplier sourcing, roasting and packaging, but its minimum for bagged coffee starts at 1,500 pounds and the facility explicitly does not offer dropshipping.
+- That fails Rising Son’s mandatory supplier-packaged/stored, blind, individual direct-to-customer model and is commercially mismatched to a low-volume launch. Fresh Roasted Coffee was recorded as `SCREENED_OUT_NO_DROPSHIP_AND_1500_LB_BAGGED_MOQ`; no qualification draft or outreach was created.
+
+### Queue and viability
+
+- Held qualification order remains **Berk’s Beans → Ross Street Roasting → Raptis Coffee**. Existing comprehensive drafts remain current and unsent.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+- Still missing for every candidate: supplier-issued complete Original/Decaf economics and sample pairing; blind parcel/return identity; legal manufacturer/packer/warehouse/distributor roles; facility licence/FDA evidence; food-safety, sanitation and allergen controls; lot-to-customer traceability; recall procedure/contact/mock-recall result; current products/completed-operations COI and additional-insured capability; indemnity; final-label approval and responsibility allocation; and binding SLA/remedies.
+
+First-party sources reviewed 2026-12-14:
+
+- https://berksbeans.com/private-label-coffee/
+- https://berksbeans.com/coffee-dropship-program/
+- https://www.rossstreetroasting.com/pages/co-manufacturing
+- https://www.rossstreetroasting.com/pages/contact-us
+- https://www.raptiscoffee.com/pages/private-label-coffee
+- https://www.raptiscoffee.com/pages/custom-item-setup
+- https://www.raptiscoffee.com/pages/contact-us
+- https://checkouts.freshroastedcoffee.com/pages/services/co-packing-and-private-label
