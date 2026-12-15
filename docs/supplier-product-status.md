@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-12-14 (America/New_York)_
+_Last updated: 2026-12-15 (America/New_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -763,3 +763,43 @@ First-party sources reviewed 2026-12-14:
 - https://www.raptiscoffee.com/pages/custom-item-setup
 - https://www.raptiscoffee.com/pages/contact-us
 - https://checkouts.freshroastedcoffee.com/pages/services/co-packing-and-private-label
+
+
+## Supplier run update — 2026-12-15
+
+### Mailbox and duplicate control
+
+- The connected account remains `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` Inbox/Sent.
+- A fresh connected-Gmail search after 2026-12-14 found no supplier, roaster, private-label, fulfillment, quote, sample, COI, recall, traceability or FDACS message. A full-history exact search found no Mill City Roasters or `millcityroasters.com` thread.
+- Gmail remained read-only because it can substitute the Gmail identity. The hosted Inbox, Sent, bounces, attachments and received headers remain inaccessible, so recipient-delivered From verification and complete duplicate reconciliation cannot be completed. No email, draft, contact form, sample request, account, payment, agreement, product selection or volume commitment was created or sent.
+
+### New research screen: Mill City Roasters
+
+- Mill City’s official pages state that its Minneapolis facility handles sourcing, taste-profile development, roasting and packaging. It offers curated-menu or custom coffee, branded bags/labels and direct-to-consumer fulfillment.
+- Its current toll menu has a **40-pound minimum order in 5-pound increments**. Returning toll orders are publicly targeted to leave the roastery in 2–3 days. The standard toll pack is a 5-pound vented kraft bag; branded retail packaging and DTC fulfillment require separate pricing.
+- Public retail-format reference pricing is $10.60–$12.90 per 12 oz or $9.26–$11.16 per 10 oz, calculated using an order of 1,000 custom-printed bags. This is not a Rising Son quote and does not establish the required low-volume DTC economics, bag ownership, storage, pick/pack, parcel or integration costs.
+- Preliminary Original screens include Brazil Serra Negra (mild/creamy, cocoa, mixed nuts, caramel corn) and darker Shop Dog (tobacco/root-beer character). Neither proves Rising Son’s full rich/bright, low-acid, low-bitterness, earthy, strong-smooth, clean-aftertaste target.
+- The current Colombia Huila EA Decaf is a medium roast described as rich/buttery with red apple, brown sugar and cinnamon; detailed notes include chocolate-cookie, nut, soft/velvety body and a quick clean finish. Exact private-label continuity, similarity to a selected Original and paired sample fit remain unverified.
+- Mandatory gaps remain: complete low-volume Original/Decaf quote; whole-bean/ground retail variants; setup, label, packaging, storage, pick/pack, integration, subscription and 1/2/3-bag zone costs; blind parcel/return/tracking presentation; legal manufacturer/packer/distributor roles; facility licences and FDA status; food-safety/allergen controls; lot-to-customer traceability; recall/withdrawal procedure, contacts and mock-recall evidence; current products/completed-operations COI; additional-insured capability; indemnity; final-label allocation; and binding remedies.
+- Mill City is **research-stage only**. The 40-pound production minimum and custom-bag pricing basis appear mismatched to the current near-zero-upfront launch unless written terms establish a materially smaller no-commitment DTC pilot. It is not promoted ahead of the existing queue.
+
+### Prepared but unsent
+
+- A comprehensive qualification draft was saved at `docs/mill-city-roasters-supplier-qualification-draft-2026-12-15.md`.
+- The first pass/fail questions are whether Mill City can hold inputs/finished coffee and blind-fulfill individual consumer orders without a 40-pound-per-SKU commitment, and whether a low-volume stock-bag/label pilot exists.
+- The draft remains unsent until supported access to the hosted mailbox allows Inbox/Sent/bounce reconciliation and a recipient-side header test proves exactly `From: hello@therisingsoncoffee.com`.
+
+### Queue and viability
+
+- Held qualification order remains **Berk’s Beans → Ross Street Roasting → Raptis Coffee**.
+- Verified primary: **0**
+- Verified contingency 1: **0**
+- Verified contingency 2: **0**
+
+First-party sources reviewed 2026-12-15:
+
+- https://millcityroasters.com/pages/private-label-roasting
+- https://millcityroasters.com/pages/roastery-services
+- https://millcityroasters.com/pages/toll-roasting-menu
+- https://millcityroasters.com/products/colombia-huila-ea-decaf-specialty-green-coffee
+- https://millcityroasters.com/pages/contact
