@@ -1,6 +1,6 @@
 # Supplier & Product Status
 
-_Last updated: 2026-12-15 (America/New_York)_
+_Last updated: 2026-12-16 (America/New_York)_
 
 This tracker supplements `docs/launch-readiness.md`. It does not designate a final supplier or authorize spending, samples, contracts, checkout, or product selection.
 
@@ -803,3 +803,33 @@ First-party sources reviewed 2026-12-15:
 - https://millcityroasters.com/pages/toll-roasting-menu
 - https://millcityroasters.com/products/colombia-huila-ea-decaf-specialty-green-coffee
 - https://millcityroasters.com/pages/contact
+
+
+## Supplier run — 2026-12-16
+
+### Mailbox and duplicate control
+
+- The authorized Gmail profile was reverified as `therisingsoncoffee@gmail.com`, not the separately hosted `hello@therisingsoncoffee.com` mailbox.
+- Fresh read-only Gmail searches found no supplier/roaster/quote/COI/recall/traceability message after 2026-12-15, no Berk's Beans/Ross Street Roasting/Raptis Coffee thread, no inbound message to `hello@` after that date, no self-test from `hello@` to the Gmail account, and no inbound CoffeeAM/Temecula/Roastify/Liberty message in connected Gmail.
+- These searches do not inspect the hosted Inbox/Sent, known CoffeeAM and Temecula replies, bounces or attachments and do not prove the recipient-delivered From identity. Gmail remains read-only for supplier work. No email, form, call, sample request, account, payment, agreement, product selection or volume promise was made.
+
+### Berk's Beans first-priority revalidation
+
+Official dropship and private-label pages were rechecked on 2026-12-16. Public screening evidence continues to support supplier roasting, 12 oz/5 lb branded packaging, one-bag dropship orders after a six-bag initial label setup, whole-bean and multiple grind options, individual nationwide shipment, plain outer boxes, tracking and Decaf availability. The current public reference terms remain $13/lb for house blends ($9.75 coffee content per 12 oz bag), $1 per bag for the branded bag/front label, $3.50 pick/pack per order and actual carrier shipping. Separate private-label terms still show a $0.50 back label and bulk/deposit terms, so written program-specific reconciliation remains mandatory. These are not a Rising Son quote.
+
+Reserva Andina Tuxedo Roast and its Swiss Water Process Decaf remain the strongest documented like-for-like sensory screen, not selected products. Berk's is still not viable until it supplies a Rising Son-specific complete quote, paired samples and the full legal-role/facility/licence/FDA, food-safety/allergen, lot-to-customer traceability, recall, COI/additional-insured, indemnity, final-label and remedies evidence package.
+
+### Controlled next action
+
+The comprehensive Berk's qualification request in `docs/supplier-outreach-drafts.md` remains current and unsent. It is the first message to send only after supported hosted-mailbox access allows:
+
+1. complete hosted Inbox/Sent/bounce/attachment reconciliation;
+2. confirmation that no Berk's thread already exists there; and
+3. a recipient-side header test proving exactly `From: hello@therisingsoncoffee.com`.
+
+The held order remains **Berk's Beans → Ross Street Roasting → Raptis Coffee**. Mill City Roasters remains research-stage only because its public 40-pound toll minimum and 1,000-custom-bag retail reference do not yet establish a low-volume stock-bag/label blind-DTC pilot. Verified primary: **none**. Verified contingency 1: **none**. Verified contingency 2: **none**.
+
+First-party sources rechecked 2026-12-16:
+
+- https://berksbeans.com/coffee-dropship-program/
+- https://berksbeans.com/private-label-coffee/
